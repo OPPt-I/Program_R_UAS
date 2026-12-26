@@ -1,0 +1,9 @@
+"model","versi","keluarga","variabel","Dbar","Dhat","pD","DIC"
+"CPH 1","awal","CPH","tambang + perkebunan + hutan + sawit + pulau",1636.76493403499,1609.66701191069,27.0979221243024,1663.8628561593
+"CPH 1","terbakar","CPH","tambang + perkebunan + hutan + sawit + pulau + terbakar",1637.6388647862,1611.04677797676,26.5920868094379,1664.23095159563
+"CPH 2","awal","CPH","PDRB + tambang + sawit",1709.14606018535,1678.46167057375,30.6843896116011,1739.83044979695
+"CPH 2","terbakar","CPH","PDRB + tambang + sawit + terbakar",1708.92030797918,1678.41345314558,30.5068548336046,1739.42716281279
+"Weibull AFT","awal","Weibull","tambang + penduduk + perkebunan + hutan + sawit + pulau",1129.3113782637,1100.62501539803,28.6863628656622,1157.99774112936
+"Weibull AFT","terbakar","Weibull","tambang + penduduk + perkebunan + hutan + sawit + pulau + terbakar",1130.16378428218,1102.01275438811,28.1510298940766,1158.31481417626
+"Exponential AFT","awal","Eksponensial","tambang + penduduk + perkebunan + hutan + sawit + pulau",1376.5974887594,1357.12652653462,19.4709622247792,1396.06845098418
+"Exponential AFT","terbakar","Eksponensial","tambang + penduduk + perkebunan + hutan + sawit + pulau + terbakar",1376.2410708589,1357.09198261568,19.1490882432256,1395.39015910213

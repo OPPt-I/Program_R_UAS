@@ -1,0 +1,498 @@
+provinsi,kota/kab,status,waktu,PDRB,pertambangan,pdd,perkebunan,luas_awal,luas_sawit,pulau
+Aceh,Aceh Barat,1,11,1012,1,174500,Karet,277331,10863,Sumatera
+Aceh,Aceh Barat Daya,1,19,515,1,126700,Sawit,184609,19478,Sumatera
+Aceh,Aceh Besar,0,20,1705,1,353700,Lain-lain,288511,1677,Sumatera
+Aceh,Aceh Jaya,0,20,321,0,77200,Sawit,382172,16030,Sumatera
+Aceh,Aceh Selatan,0,20,1030,1,203200,Sawit,419587,11406,Sumatera
+Aceh,Aceh Singkil,1,6,635,0,103200,Sawit,182304,32452,Sumatera
+Aceh,Aceh Tamiang,1,11,1303,0,253500,Sawit,213642,21956,Sumatera
+Aceh,Aceh Tengah,0,20,781,0,176500,Lain-lain,467848,0,Sumatera
+Aceh,Aceh Tenggara,0,20,375,0,180000,Lain-lain,415758,2658,Sumatera
+Aceh,Aceh Timur,1,15,1881,0,363000,Sawit,538626,26357,Sumatera
+Aceh,Aceh Utara,1,14,14295,0,534100,Lain-lain,269275,18185,Sumatera
+Aceh,Banda Aceh,1,6,1480,0,225100,Tidak ada,5902,0,Sumatera
+Aceh,Bener Meriah,0,20,537,0,123000,Lain-lain,191875,1300,Sumatera
+Aceh,Bireuen,1,19,1750,0,392300,Lain-lain,176301,4130,Sumatera
+Aceh,Gayo Lues,0,20,275,0,80000,Lain-lain,541756,0,Sumatera
+Aceh,Langsa,1,8,690,0,149600,Lain-lain,19428,386,Sumatera
+Aceh,Lhokseumawe,0,20,7456,0,171900,Lain-lain,13814,209,Sumatera
+Aceh,Nagan Raya,1,9,820,1,140300,Sawit,336815,52145,Sumatera
+Aceh,Pidie,0,20,1530,1,381400,Lain-lain,295653,92,Sumatera
+Aceh,Pidie Jaya,0,20,548,0,133900,Lain-lain,96177,784,Sumatera
+Aceh,Sabang,0,20,127,0,30900,Lain-lain,12372,0,Sumatera
+Aceh,Simeulue,0,20,166,0,81100,Lain-lain,181370,3719,Sumatera
+Aceh,Subulussalam,1,6,226,1,68000,Sawit,112341,18993,Sumatera
+Bali,Badung,0,20,4101,0,546700,Lain-lain,39570,0,Bali&NT
+Bali,Bangli,0,20,832,0,216100,Lain-lain,52086,0,Bali&NT
+Bali,Buleleng,0,20,2471,0,626200,Lain-lain,131412,0,Bali&NT
+Bali,Denpasar,0,20,3934,0,793000,Lain-lain,12558,0,Bali&NT
+Bali,Gianyar,0,20,2419,0,471600,Lain-lain,36388,0,Bali&NT
+Bali,Jembrana,0,20,1309,0,262600,Lain-lain,84873,0,Bali&NT
+Bali,Karangasem,0,20,1366,0,397800,Lain-lain,84016,0,Bali&NT
+Bali,Klungkung,0,20,963,0,171100,Lain-lain,31517,0,Bali&NT
+Bali,Tabanan,0,20,1790,0,422300,Lain-lain,85373,0,Bali&NT
+BangkaBelitung,Bangka,1,8,1565,1,278740,Sawit,295243,13975,Sumatera
+BangkaBelitung,Bangka Barat,1,6,2028,1,176196,Sawit,278160,18705,Sumatera
+BangkaBelitung,Bangka Selatan,1,8,939,1,173485,Sawit,347754,22703,Sumatera
+BangkaBelitung,Bangka Tengah,1,7,1038,1,162194,Sawit,217029,8762,Sumatera
+BangkaBelitung,Belitung,1,6,960,1,156764,Sawit,225235,5834,Sumatera
+BangkaBelitung,Belitung Timur,1,9,685,1,107029,Sawit,247298,5457,Sumatera
+BangkaBelitung,Pangkal Pinang,1,9,998,1,175819,Tidak ada,10835,0,Sumatera
+Banten,Cilegon,0,20,8887,0,374600,Tidak ada,16370,0,Jawa
+Banten,Kota Serang,0,20,2533,0,577800,Lain-lain,26469,0,Jawa
+Banten,Kota Tangerang,0,20,20079,0,1798600,Tidak ada,18134,0,Jawa
+Banten,Lebak,0,20,3171,1,1204100,Lain-lain,328833,3005,Jawa
+Banten,Pandeglang,0,20,3211,1,1149600,Lain-lain,275598,3863,Jawa
+Banten,Serang,0,20,7638,0,1402800,Lain-lain,145931,0,Jawa
+Banten,Tangerang,0,20,15324,0,2834400,Lain-lain,102902,0,Jawa
+Banten,Tangerang Selatan,0,20,4948,0,1290300,Tidak ada,16465,0,Jawa
+Bengkulu,Bengkulu,1,16,1504,0,308500,Sawit,18556,800,Sumatera
+Bengkulu,Bengkulu Selatan,1,11,415,0,142900,Sawit,117920,15240,Sumatera
+Bengkulu,Bengkulu Tengah,1,12,352,1,98300,Karet,101603,11450,Sumatera
+Bengkulu,Bengkulu Utara,1,13,861,1,257700,Sawit,409312,41830,Sumatera
+Bengkulu,Kaur,1,14,185,1,107900,Lain-lain,246480,9040,Sumatera
+Bengkulu,Kepahiang,0,20,533,0,124900,Lain-lain,69863,110,Sumatera
+Bengkulu,Lebong,0,20,382,1,99200,Lain-lain,165638,240,Sumatera
+Bengkulu,Mukomuko,1,9,417,0,155800,Sawit,407133,102660,Sumatera
+Bengkulu,Rejang Lebong,1,20,1223,0,246800,Lain-lain,148299,820,Sumatera
+Bengkulu,Seluma,1,13,252,1,173500,Sawit,237970,33300,Sumatera
+Gorontalo,Boalemo,1,16,225,0,129300,Lain-lain,178414,2570,Sulawesi
+Gorontalo,Bone Bolango,0,20,198,1,141900,Lain-lain,188624,0,Sulawesi
+Gorontalo,Gorontalo,1,15,709,1,356000,Lain-lain,208796,0,Sulawesi
+Gorontalo,Gorontalo Utara,1,16,171,1,104100,Lain-lain,167142,0,Sulawesi
+Gorontalo,Kota Gorontalo,0,20,395,0,180100,Lain-lain,6484,0,Sulawesi
+Gorontalo,Pohuwato,0,20,341,1,128800,Lain-lain,430728,1950,Sulawesi
+JakartaRaya,Jakarta Barat,0,20,41659,0,2282000,Tidak ada,12517,0,Jawa
+JakartaRaya,Jakarta Pusat,0,20,71609,0,903000,Tidak ada,4788,0,Jawa
+JakartaRaya,Jakarta Selatan,0,20,62191,0,2062200,Tidak ada,14492,0,Jawa
+JakartaRaya,Jakarta Timur,0,20,47622,0,2693900,Tidak ada,18464,0,Jawa
+JakartaRaya,Jakarta Utara,0,20,52659,0,1645700,Tidak ada,14016,0,Jawa
+JakartaRaya,Kepulauan Seribu,0,20,1118,0,21100,Tidak ada,1060,0,Jawa
+Jambi,Batang Hari,1,4,857,1,241300,Karet,527808,53152,Sumatera
+Jambi,Bungo,1,8,814,1,303100,Karet,450245,64834,Sumatera
+Jambi,Jambi,1,9,2372,0,531900,Tidak ada,16952,0,Sumatera
+Jambi,Kerinci,0,20,1191,0,229500,Karet,338483,84,Sumatera
+Jambi,Merangin,1,14,809,1,333200,Karet,722546,71125,Sumatera
+Jambi,Muaro Jambi,1,5,875,1,343000,Sawit,509775,136404.98,Sumatera
+Jambi,Sarolangun,1,9,802,1,246300,Karet,565154,37495,Sumatera
+Jambi,Sungai Penuh,0,20,2967,0,82300,Tidak ada,35246,0,Sumatera
+Jambi,Tanjung Jabung Barat,1,4,1501,1,278700,Lain-lain,447204,72769.83,Sumatera
+Jambi,Tanjung Jabung Timur,1,9,1781,0,205300,Sawit,479640,33872,Sumatera
+Jambi,Tebo,1,6,633,1,297700,Karet,592714,60985.15,Sumatera
+JawaBarat,Bandung,0,20,21575,0,3205100,Lain-lain,175010,0,Jawa
+JawaBarat,Bandung Barat,0,20,6812,0,1522100,Lain-lain,127476,0,Jawa
+JawaBarat,Banjar,0,20,562,0,176500,Lain-lain,13010,0,Jawa
+JawaBarat,Bekasi,0,20,38997,0,2656900,Lain-lain,126775,0,Jawa
+JawaBarat,Bogor,0,20,23671,1,4813900,Lain-lain,298254,3522,Jawa
+JawaBarat,Ciamis,0,20,5632,1,1135700,Lain-lain,271337,5,Jawa
+JawaBarat,Cianjur,0,20,6570,1,2186800,Lain-lain,358244,861,Jawa
+JawaBarat,Cimahi,0,20,4898,0,545500,Tidak ada,4113,0,Jawa
+JawaBarat,Cirebon,0,20,6038,0,2044200,Lain-lain,106695,0,Jawa
+JawaBarat,Depok,0,20,4441,0,1755600,Tidak ada,19961,0,Jawa
+JawaBarat,Garut,0,20,8418,1,2422300,Lain-lain,307190,3711,Jawa
+JawaBarat,Indramayu,0,20,13369,0,1645000,Lain-lain,208157,0,Jawa
+JawaBarat,Karawang,0,20,13424,0,2144200,Lain-lain,190736,0,Jawa
+JawaBarat,Kota Bandung,0,20,19875,0,2412100,Tidak ada,16788,0,Jawa
+JawaBarat,Kota Bekasi,0,20,11113,0,2356100,Tidak ada,21407,0,Jawa
+JawaBarat,Kota Bogor,0,20,3361,0,958100,Tidak ada,11170,0,Jawa
+JawaBarat,Kota Cirebon,0,20,4690,0,293200,Tidak ada,4004,0,Jawa
+JawaBarat,Kota Sukabumi,0,20,1341,0,301000,Lain-lain,4891,0,Jawa
+JawaBarat,Kota Tasikmalaya,0,20,2833,0,640000,Lain-lain,18289,0,Jawa
+JawaBarat,Kuningan,0,20,3073,0,1023900,Lain-lain,118265,0,Jawa
+JawaBarat,Majalengka,0,20,3387,0,1153200,Lain-lain,133403,0,Jawa
+JawaBarat,Purwakarta,0,20,5547,1,859200,Lain-lain,98596,0,Jawa
+JawaBarat,Subang,0,20,5634,0,1449200,Lain-lain,215702,1032,Jawa
+JawaBarat,Sukabumi,0,20,6828,1,2358400,Lain-lain,412271,6527,Jawa
+JawaBarat,Sumedang,0,20,4311,0,1101600,Lain-lain,154980,0,Jawa
+JawaBarat,Tasikmalaya,0,20,4178,0,1687800,Lain-lain,267129,17,Jawa
+JawaTengah,Banjarnegara,0,20,2191,0,875167,Lain-lain,114594,0,Jawa
+JawaTengah,Banyumas,0,20,3487,0,1510102,Lain-lain,138454,0,Jawa
+JawaTengah,Batang,0,20,1919,0,686016,Lain-lain,85575,0,Jawa
+JawaTengah,Blora,0,20,1660,0,838159,Lain-lain,194616,0,Jawa
+JawaTengah,Boyolali,0,20,3321,0,457816,Lain-lain,108647,0,Jawa
+JawaTengah,Brebes,0,20,4148,0,1800958,Lain-lain,174364,0,Jawa
+JawaTengah,Cilacap,0,20,18162,1,1629908,Lain-lain,233438,0,Jawa
+JawaTengah,Demak,0,20,2379,0,1042932,Lain-lain,99975,0,Jawa
+JawaTengah,Grobogan,1,18,2463,0,1345879,Lain-lain,202367,0,Jawa
+JawaTengah,Jepara,0,20,3273,0,1107973,Lain-lain,102139,0,Jawa
+JawaTengah,Karanganyar,0,20,3970,0,819186,Lain-lain,80101,0,Jawa
+JawaTengah,Kebumen,0,20,2291,1,1222542,Lain-lain,132965,0,Jawa
+JawaTengah,Kendal,0,20,4168,0,965808,Lain-lain,99735,0,Jawa
+JawaTengah,Klaten,0,20,3976,0,560529,Lain-lain,70106,0,Jawa
+JawaTengah,Kota Magelang,0,20,842,0,137055,Tidak ada,1786,0,Jawa
+JawaTengah,Kota Pekalongan,0,20,1639,0,277065,Tidak ada,4580,0,Jawa
+JawaTengah,Kota Semarang,0,20,15403,0,1533686,Lain-lain,38498,0,Jawa
+JawaTengah,Kota Tegal,0,20,956,0,241070,Tidak ada,3912,0,Jawa
+JawaTengah,Kudus,0,20,10199,0,797617,Lain-lain,43541,0,Jawa
+JawaTengah,Magelang,0,20,3103,0,1180217,Lain-lain,113059,0,Jawa
+JawaTengah,Pati,0,20,3473,0,1175232,Lain-lain,158138,0,Jawa
+JawaTengah,Pekalongan,0,20,2501,0,858967,Lain-lain,88566,0,Jawa
+JawaTengah,Pemalang,0,20,2655,0,1391284,Lain-lain,113262,0,Jawa
+JawaTengah,Purbalingga,0,20,1845,0,834164,Lain-lain,80652,0,Jawa
+JawaTengah,Purworejo,0,20,2214,0,724973,Lain-lain,108838,0,Jawa
+JawaTengah,Rembang,0,20,1763,0,578232,Lain-lain,103712,0,Jawa
+JawaTengah,Salatiga,0,20,693,0,182226,Lain-lain,5302,0,Jawa
+JawaTengah,Semarang,0,20,4346,0,921865,Lain-lain,102183,0,Jawa
+JawaTengah,Sragen,0,20,2208,0,862910,Lain-lain,97627,0,Jawa
+JawaTengah,Sukoharjo,0,20,3786,0,407195,Lain-lain,49254,0,Jawa
+JawaTengah,Surakarta,0,20,3669,0,528202,Tidak ada,4626,0,Jawa
+JawaTengah,Tegal,0,20,2683,0,1420532,Lain-lain,99059,0,Jawa
+JawaTengah,Temanggung,0,20,1918,0,714411,Lain-lain,87134,0,Jawa
+JawaTengah,Wonogiri,0,20,2329,0,985024,Lain-lain,192081,0,Jawa
+JawaTengah,Wonosobo,0,20,1522,0,760819,Lain-lain,98912,0,Jawa
+JawaTimur,Bangkalan,0,20,2575,0,907000,Lain-lain,129870,0,Jawa
+JawaTimur,Banyuwangi,0,20,8029,1,1556000,Lain-lain,357727,0,Jawa
+JawaTimur,Batu,0,20,895,0,190000,Lain-lain,19444,0,Jawa
+JawaTimur,Blitar,0,20,4125,0,1117000,Lain-lain,174852,0,Jawa
+JawaTimur,Bojonegoro,0,20,4608,0,1210000,Lain-lain,231063,0,Jawa
+JawaTimur,Bondowoso,0,20,1685,0,737000,Lain-lain,154286,0,Jawa
+JawaTimur,Gresik,0,20,11102,0,1177000,Lain-lain,122882,0,Jawa
+JawaTimur,Jember,0,20,7821,0,2333000,Lain-lain,328852,0,Jawa
+JawaTimur,Jombang,0,20,4531,0,1202000,Lain-lain,111899,0,Jawa
+JawaTimur,Kediri,0,20,5017,0,1500000,Lain-lain,151929,0,Jawa
+JawaTimur,Kota Blitar,0,20,543,0,132000,Tidak ada,3335,0,Jawa
+JawaTimur,Kota Kediri,0,20,18746,0,269000,Lain-lain,6916,0,Jawa
+JawaTimur,Kota Madiun,0,20,846,0,171000,Lain-lain,3449,0,Jawa
+JawaTimur,Kota Malang,0,20,9594,0,820000,Lain-lain,10978,0,Jawa
+JawaTimur,Kota Mojokerto,0,20,887,0,120000,Lain-lain,2019,0,Jawa
+JawaTimur,Kota Pasuruan,0,20,810,0,186000,Lain-lain,3848,0,Jawa
+JawaTimur,Kota Probolinggo,0,20,1433,0,217000,Lain-lain,5389,0,Jawa
+JawaTimur,Lamongan,0,20,3696,0,1179000,Lain-lain,174968,0,Jawa
+JawaTimur,Lumajang,0,20,4570,1,1006000,Lain-lain,180516,0,Jawa
+JawaTimur,Madiun,0,20,2022,0,662000,Lain-lain,111339,0,Jawa
+JawaTimur,Magetan,0,20,2393,0,620000,Lain-lain,69824,0,Jawa
+JawaTimur,Malang,0,20,10466,1,2446000,Lain-lain,343510,0,Jawa
+JawaTimur,Mojokerto,0,20,4342,0,1025000,Lain-lain,97127,0,Jawa
+JawaTimur,Nganjuk,0,20,3492,0,1017000,Lain-lain,128532,0,Jawa
+JawaTimur,Ngawi,0,20,2282,0,818000,Lain-lain,138786,0,Jawa
+JawaTimur,Pacitan,0,20,1121,1,541000,Lain-lain,141680,0,Jawa
+JawaTimur,Pamekasan,0,20,1552,0,796000,Lain-lain,79776,0,Jawa
+JawaTimur,Pasuruan,0,20,4848,0,1512000,Lain-lain,148660,0,Jawa
+JawaTimur,Ponorogo,0,20,2465,0,855000,Lain-lain,140359,0,Jawa
+JawaTimur,Probolinggo,0,20,4895,0,1096000,Lain-lain,171974,0,Jawa
+JawaTimur,Sampang,0,20,2022,0,878000,Lain-lain,122473,0,Jawa
+JawaTimur,Sidoarjo,0,20,19111,0,1941000,Lain-lain,72026,0,Jawa
+JawaTimur,Situbondo,0,20,2573,0,648000,Lain-lain,165734,0,Jawa
+JawaTimur,Sumenep,0,20,4250,0,1042000,Lain-lain,207811,0,Jawa
+JawaTimur,Surabaya,0,20,56313,0,2765000,Tidak ada,33056,0,Jawa
+JawaTimur,Trenggalek,0,20,1683,0,674000,Lain-lain,122942,0,Jawa
+JawaTimur,Tuban,0,20,4736,0,1118000,Lain-lain,197571,0,Jawa
+JawaTimur,Tulungagung,0,20,5588,0,990000,Lain-lain,114532,0,Jawa
+KalimantanBarat,Bengkayang,1,6,1057,1,215300,Sawit,536386,128498,Kalimantan
+KalimantanBarat,Kapuas Hulu,0,20,1270,1,222200,Sawit,3046459,87985,Kalimantan
+KalimantanBarat,Kayong Utara,1,10,589,1,95600,Sawit,455821,36896,Kalimantan
+KalimantanBarat,Ketapang,1,10,2755,1,427500,Sawit,2916475,649243,Kalimantan
+KalimantanBarat,Kota Pontianak,1,11,5965,0,554800,Tidak ada,10654,0,Kalimantan
+KalimantanBarat,Kubu Raya,1,9,6893,0,501000,Sawit,841994,112259,Kalimantan
+KalimantanBarat,Landak,1,8,1570,1,329600,Sawit,797623,135708,Kalimantan
+KalimantanBarat,Melawi,1,16,520,1,178600,Sawit,975915,51047,Kalimantan
+KalimantanBarat,Pontianak,1,9,5670,1,234000,Lain-lain,196990,21113,Kalimantan
+KalimantanBarat,Sambas,1,6,2878,1,496100,Sawit,566795,95955,Kalimantan
+KalimantanBarat,Sanggau,1,8,2516,1,408500,Sawit,1225057,280680,Kalimantan
+KalimantanBarat,Sekadau,1,11,589,0,181600,Sawit,552804,105767,Kalimantan
+KalimantanBarat,Singkawang,1,11,1202,0,186500,Karet,44211,5009,Kalimantan
+KalimantanBarat,Sintang,1,12,1925,0,364800,Sawit,2175520,200133,Kalimantan
+KalimantanSelatan,Balangan,1,13,1103,1,112400,Karet,184973,2785,Kalimantan
+KalimantanSelatan,Banjar,1,13,2412,1,506800,Karet,448420,21200,Kalimantan
+KalimantanSelatan,Banjar Baru,1,9,685,0,199600,Karet,34471,159,Kalimantan
+KalimantanSelatan,Banjarmasin,1,14,3470,0,625500,Tidak ada,7795,0,Kalimantan
+KalimantanSelatan,Barito Kuala,1,11,2079,0,276200,Sawit,235203,21340,Kalimantan
+KalimantanSelatan,Hulu Sungai Selatan,1,18,833,1,212500,Karet,168607,13140,Kalimantan
+KalimantanSelatan,Hulu Sungai Tengah,0,20,768,0,243500,Karet,166749,0,Kalimantan
+KalimantanSelatan,Hulu Sungai Utara,1,13,647,0,209300,Sawit,92581,3827,Kalimantan
+KalimantanSelatan,Kota Baru,1,10,3582,1,290100,Sawit,879437,155813,Kalimantan
+KalimantanSelatan,Tabalong,1,14,2132,1,218600,Karet,360241,4380,Kalimantan
+KalimantanSelatan,Tanah Bumbu,1,8,2227,1,267900,Sawit,468765,74565,Kalimantan
+KalimantanSelatan,Tanah Laut,1,8,1650,1,296300,Sawit,372438,73260,Kalimantan
+KalimantanSelatan,Tapin,1,9,662,1,167900,Sawit,214008,56479,Kalimantan
+KalimantanTengah,Barito Selatan,1,13,701,1,124000,Karet,618504,4109.18,Kalimantan
+KalimantanTengah,Barito Timur,1,9,481,1,97100,Karet,289514,49631.98,Kalimantan
+KalimantanTengah,Barito Utara,1,16,811,1,120900,Karet,957420,27705.54,Kalimantan
+KalimantanTengah,Gunung Mas,1,13,504,1,96800,Sawit,991015,79965.43,Kalimantan
+KalimantanTengah,Kapuas,1,13,1616,1,329400,Karet,1678475,128870.51,Kalimantan
+KalimantanTengah,Katingan,1,15,977,1,141400,Sawit,1899980,102125.58,Kalimantan
+KalimantanTengah,Kotawaringin Barat,1,5,1778,1,235300,Sawit,788882,277303.93,Kalimantan
+KalimantanTengah,Kotawaringin Timur,1,4,2079,1,373800,Sawit,1486896,460030.54,Kalimantan
+KalimantanTengah,Lamandau,1,9,420,1,62800,Sawit,705143,158592.94,Kalimantan
+KalimantanTengah,Murung Raya,0,20,735,1,97000,Sawit,2373503,0,Kalimantan
+KalimantanTengah,Palangka Raya,1,12,1111,0,220200,Karet,252233,8948.12,Kalimantan
+KalimantanTengah,Pulang Pisau,1,12,544,0,119600,Sawit,932443,84695.2,Kalimantan
+KalimantanTengah,Seruyan,1,9,737,1,139400,Sawit,1616212,377028.64,Kalimantan
+KalimantanTengah,Sukamara,1,7,453,1,44800,Sawit,315023,62806,Kalimantan
+KalimantanTimur,Balikpapan,1,12,12229,0,557600,Sawit,53775,40,Kalimantan
+KalimantanTimur,Berau,1,15,2521,1,179100,Sawit,2159871,270460,Kalimantan
+KalimantanTimur,Bontang,1,12,26236,0,143700,Tidak ada,16249,70,Kalimantan
+KalimantanTimur,Kutai Barat,1,18,2196,1,165100,Sawit,3146531,169030,Kalimantan
+KalimantanTimur,Kutai Kartanegara,1,10,27280,1,626700,Sawit,2479425,223360,Kalimantan
+KalimantanTimur,Kutai Timur,1,11,9279,1,255600,Sawit,3099445,465780,Kalimantan
+KalimantanTimur,Pasir,1,9,2613,1,230300,Sawit,1029510,194220,Kalimantan
+KalimantanTimur,Penajam Paser Utara,1,7,1549,1,142900,Sawit,316575,46040,Kalimantan
+KalimantanTimur,Samarinda,1,9,8601,1,727500,Karet,71812,1210,Kalimantan
+KalimantanUtara,Bulungan,1,13,9110,1,112700,Sawit,1265563,2310,Kalimantan
+KalimantanUtara,Malinau,0,20,5691,1,62600,Lain-lain,3979802,2130,Kalimantan
+KalimantanUtara,Nunukan,1,14,11184,1,140800,Sawit,1368746,33300,Kalimantan
+KalimantanUtara,Tana Tidung,1,9,3050,1,15200,Sawit,272071,490,Kalimantan
+KalimantanUtara,Tarakan,1,6,14936,0,193400,Tidak ada,22727,0,Kalimantan
+KepulauanRiau,Batam,1,9,18653,0,954600,Lain-lain,99312,0,Sumatera
+KepulauanRiau,Bintan,1,11,2280,1,143000,Karet,132063,1101,Sumatera
+KepulauanRiau,Karimun,1,13,1433,1,213500,Karet,91036,204,Sumatera
+KepulauanRiau,Kepulauan Anambas,0,20,940,0,37600,Lain-lain,63242,0,Sumatera
+KepulauanRiau,Lingga,1,18,411,1,86500,Karet,218643,0,Sumatera
+KepulauanRiau,Natuna,1,17,2388,0,69300,Lain-lain,195123,0,Sumatera
+KepulauanRiau,Tanjung Pinang,1,8,1684,1,188300,Tidak ada,14665,0,Sumatera
+Lampung,Bandar Lampung,0,20,4549,0,885363,Tidak ada,17476,30,Sumatera
+Lampung,Lampung Barat,0,20,1123,0,278189,Lain-lain,503102,40,Sumatera
+Lampung,Lampung Selatan,1,14,3988,1,915463,Lain-lain,214288,7270,Sumatera
+Lampung,Lampung Tengah,1,12,4446,1,1174534,Sawit,457161,19180,Sumatera
+Lampung,Lampung Timur,0,20,3542,0,954694,Lain-lain,390151,7510,Sumatera
+Lampung,Lampung Utara,1,19,2423,0,585973,Lain-lain,252585,8020,Sumatera
+Lampung,Mesuji,1,9,1324,0,188030,Karet,215679,22060,Sumatera
+Lampung,Metro,0,20,409,0,145985,Tidak ada,7770,0,Sumatera
+Lampung,Pesawaran,0,20,1489,1,400208,Lain-lain,134316,790,Sumatera
+Lampung,Pringsewu,1,20,1442,1,366615,Lain-lain,59336,1140,Sumatera
+Lampung,Tanggamus,0,20,2642,1,538418,Lain-lain,273592,30,Sumatera
+Lampung,Tulang Bawang Barat,1,8,1202,0,251489,Karet,128861,4010,Sumatera
+Lampung,Tulang Bawang,1,12,3437,0,399291,Karet,307911,18920,Sumatera
+Lampung,Way Kanan,1,7,1067,1,407525,Lain-lain,351302,13770,Sumatera
+Maluku,Ambon,0,20,1258,0,331254,Lain-lain,30196,853,Maluku
+Maluku,Buru,0,20,230,0,108445,Lain-lain,442600,0,Maluku
+Maluku,Buru Selatan,0,20,116,0,53671,Lain-lain,423826,0,Maluku
+Maluku,Kepulauan Aru,0,20,149,0,84138,Lain-lain,810885,0,Maluku
+Maluku,Maluku Barat Daya,0,20,181,1,70714,Lain-lain,453541,0,Maluku
+Maluku,Maluku Tengah,0,20,465,0,361698,Lain-lain,853873,0,Maluku
+Maluku,Maluku Tenggara,0,20,279,0,96442,Lain-lain,100278,0,Maluku
+Maluku,Maluku Tenggara Barat,0,20,364,0,105341,Lain-lain,436181,0,Maluku
+Maluku,Seram Bagian Barat,0,20,256,1,164656,Lain-lain,446332,0,Maluku
+Maluku,Seram Bagian Timur,0,20,113,0,99065,Lain-lain,582822,0,Maluku
+Maluku,Tual,1,16,130,0,58082,Lain-lain,23408,0,Maluku
+MalukuUtara,Halmahera Barat,0,20,179,1,100424,Lain-lain,215451,0,Maluku
+MalukuUtara,Halmahera Selatan,0,20,410,1,198911,Lain-lain,799187,0,Maluku
+MalukuUtara,Halmahera Tengah,0,20,174,1,42815,Lain-lain,220775,0,Maluku
+MalukuUtara,Halmahera Timur,0,20,166,1,73109,Lain-lain,637370,0,Maluku
+MalukuUtara,Halmahera Utara,0,20,361,1,161847,Lain-lain,343387,0,Maluku
+MalukuUtara,Kepulauan Sula,0,20,243,1,132524,Lain-lain,466677,0,Maluku
+MalukuUtara,Pulau Morotai,0,20,104,1,52697,Lain-lain,231587,0,Maluku
+MalukuUtara,Ternate,0,20,389,0,185705,Lain-lain,16092,0,Maluku
+MalukuUtara,Tidore Kepulauan,0,20,190,1,90055,Lain-lain,167485,0,Maluku
+NusaTenggaraBarat,Bima,0,20,1194,1,439228,Lain-lain,419235,0,Bali&NT
+NusaTenggaraBarat,Dompu,1,20,727,1,218973,Lain-lain,226753,0,Bali&NT
+NusaTenggaraBarat,Kota Bima,0,20,342,0,142579,Lain-lain,21044,0,Bali&NT
+NusaTenggaraBarat,Lombok Barat,0,20,1808,1,599986,Lain-lain,89919,0,Bali&NT
+NusaTenggaraBarat,Lombok Tengah,0,20,1598,0,860209,Lain-lain,115822,0,Bali&NT
+NusaTenggaraBarat,Lombok Timur,0,20,2204,0,1105582,Lain-lain,160277,0,Bali&NT
+NusaTenggaraBarat,Lombok Utara,0,20,622,0,200072,Lain-lain,80238,0,Bali&NT
+NusaTenggaraBarat,Mataram,0,20,1384,0,402843,Lain-lain,6020,0,Bali&NT
+NusaTenggaraBarat,Sumbawa,0,20,1371,1,415789,Lain-lain,661159,0,Bali&NT
+NusaTenggaraBarat,Sumbawa Barat,0,20,4382,1,114951,Lain-lain,174753,0,Bali&NT
+NusaTenggaraTimur,Alor,0,20,442,0,190000,Lain-lain,293231,0,Bali&NT
+NusaTenggaraTimur,Belu,0,20,843,1,352300,Lain-lain,221194,0,Bali&NT
+NusaTenggaraTimur,Ende,0,20,836,1,260600,Lain-lain,205810,0,Bali&NT
+NusaTenggaraTimur,Flores Timur,0,20,658,0,232600,Lain-lain,174103,0,Bali&NT
+NusaTenggaraTimur,Kota Kupang,0,20,2188,0,336200,Lain-lain,15650,0,Bali&NT
+NusaTenggaraTimur,Kupang,0,20,1248,1,304600,Lain-lain,508933,0,Bali&NT
+NusaTenggaraTimur,Lembata,0,20,181,0,117800,Lain-lain,125720,0,Bali&NT
+NusaTenggaraTimur,Manggarai,0,20,1044,1,292500,Lain-lain,133437,0,Bali&NT
+NusaTenggaraTimur,Manggarai Barat,0,20,477,0,221700,Lain-lain,311580,0,Bali&NT
+NusaTenggaraTimur,Manggarai Timur,0,20,681,1,252700,Lain-lain,239156,0,Bali&NT
+NusaTenggaraTimur,Nagekeo,0,20,497,1,130100,Lain-lain,143930,0,Bali&NT
+NusaTenggaraTimur,Ngada,0,20,751,0,142400,Lain-lain,168423,0,Bali&NT
+NusaTenggaraTimur,Rote Ndao,0,20,324,0,119900,Lain-lain,128502,0,Bali&NT
+NusaTenggaraTimur,Sabu Raijua,0,20,147,1,73000,Lain-lain,46088,0,Bali&NT
+NusaTenggaraTimur,Sikka,0,20,926,0,300300,Lain-lain,168802,0,Bali&NT
+NusaTenggaraTimur,Sumba Barat,0,20,874,0,111000,Lain-lain,70620,0,Bali&NT
+NusaTenggaraTimur,Sumba Barat Daya,0,20,633,0,284900,Lain-lain,139987,0,Bali&NT
+NusaTenggaraTimur,Sumba Tengah,0,20,192,0,62500,Lain-lain,181385,0,Bali&NT
+NusaTenggaraTimur,Sumba Timur,0,20,726,1,227700,Lain-lain,697064,0,Bali&NT
+NusaTenggaraTimur,Timor Tengah Selatan,0,20,1068,1,441200,Lain-lain,392742,0,Bali&NT
+NusaTenggaraTimur,Timor Tengah Utara,0,20,510,1,229800,Lain-lain,260144,0,Bali&NT
+Papua,Asmat,0,20,112,0,77278,Lain-lain,2501322,0,Papua
+Papua,Biak Numfor,0,20,589,0,127779,Lain-lain,222111,0,Papua
+Papua,Boven Digoel,0,20,288,0,56300,Lain-lain,2353664,0,Papua
+Papua,Deiyai,0,20,115,1,62588,Lain-lain,183606,0,Papua
+Papua,Dogiyai,0,20,226,1,84903,Lain-lain,463847,0,Papua
+Papua,Intan Jaya,0,20,85,1,40812,Lain-lain,462816,0,Papua
+Papua,Jayapura,0,20,510,1,112877,Lain-lain,1432619,0,Papua
+Papua,Jayawijaya,0,20,543,0,197719,Lain-lain,261789,0,Papua
+Papua,Keerom,0,20,168,1,49020,Sawit,906566,14244,Papua
+Papua,Kepulauan Yapen,0,20,260,0,83606,Tidak ada,242496,0,Papua
+Papua,Kota Jayapura,0,20,1578,0,258889,Tidak ada,74841,0,Papua
+Papua,Lanny Jaya,0,20,130,0,149688,Lain-lain,367609,0,Papua
+Papua,Mamberamo Raya,0,20,58,0,18490,Tidak ada,2887564,0,Papua
+Papua,Mamberamo Tengah,0,20,54,0,39908,Lain-lain,307997,0,Papua
+Papua,Mappi,0,20,132,0,82302,Lain-lain,2578872,0,Papua
+Papua,Merauke,0,20,1027,0,197301,Lain-lain,4368571,0,Papua
+Papua,Mimika,0,20,9432,1,183491,Lain-lain,1778266,0,Papua
+Papua,Nabire,0,20,741,1,130900,Lain-lain,1221865,0,Papua
+Papua,Nduga,0,20,56,0,79702,Lain-lain,696807,0,Papua
+Papua,Paniai,0,20,247,1,154716,Lain-lain,470634,0,Papua
+Papua,Pegunungan Bintang,0,20,119,1,65982,Lain-lain,1525279,0,Papua
+Papua,Puncak,0,20,150,0,93999,Lain-lain,795762,0,Papua
+Papua,Puncak Jaya,0,20,215,0,102002,Lain-lain,441378,0,Papua
+Papua,Sarmi,0,20,169,0,33305,Lain-lain,1400587,0,Papua
+Papua,Supiori,0,20,74,0,15990,Lain-lain,66956,0,Papua
+Papua,Tolikara,0,20,110,0,115381,Lain-lain,363316,0,Papua
+Papua,Waropen,0,20,98,0,24919,Tidak ada,1078756,0,Papua
+Papua,Yahukimo,0,20,91,0,165912,Lain-lain,1458581,0,Papua
+Papua,Yalimo,0,20,54,0,51218,Lain-lain,399738,0,Papua
+PapuaBarat,Fakfak,0,20,429,0,85197,Lain-lain,1092617,2810,Papua
+PapuaBarat,Kaimana,0,20,249,0,62256,Lain-lain,1608454,0,Papua
+PapuaBarat,Kota Sorong,0,20,966,0,284410,Lain-lain,29291,0,Papua
+PapuaBarat,Manokwari,0,20,721,1,192663,Sawit,1281744,10100,Papua
+PapuaBarat,Maybrat,0,20,77,1,42991,Lain-lain,329108,0,Papua
+PapuaBarat,Raja Ampat,0,20,196,1,64141,Lain-lain,776998,0,Papua
+PapuaBarat,Sorong,0,20,1789,1,118679,Lain-lain,774040,0,Papua
+PapuaBarat,Sorong Selatan,0,20,172,0,52469,Lain-lain,562204,0,Papua
+PapuaBarat,Tambrauw,0,20,18,0,28379,Lain-lain,646693,0,Papua
+PapuaBarat,Teluk Bintuni,0,20,324,0,87083,Sawit,2068612,3190,Papua
+PapuaBarat,Teluk Wondama,0,20,92,1,41644,Lain-lain,642196,0,Papua
+Riau,Bengkalis,1,5,23150,0,498300,Sawit,775162,142831,Sumatera
+Riau,Dumai,1,4,2916,0,253800,Sawit,213048,38695,Sumatera
+Riau,Indragiri Hilir,1,8,4348,1,661800,Lain-lain,1273624,109270,Sumatera
+Riau,Indragiri Hulu,1,5,2829,1,363400,Sawit,748194,57667,Sumatera
+Riau,Kampar,1,5,6990,1,688200,Sawit,1014927,226174,Sumatera
+Riau,Kepulauan Meranti,1,10,2135,1,176300,Lain-lain,353668,0,Sumatera
+Riau,Kuantan Singingi,1,5,1947,1,292100,Sawit,491181,83101,Sumatera
+Riau,Pekanbaru,1,4,5253,0,897800,Sawit,59391,6013,Sumatera
+Riau,Pelalawan,1,4,2179,0,301800,Sawit,1158304,205300,Sumatera
+Riau,Rokan Hilir,1,4,9794,0,553200,Sawit,864738,194357,Sumatera
+Riau,Rokan Hulu,1,3,1867,1,474800,Sawit,679111,266278,Sumatera
+Riau,Siak,1,4,13536,0,376700,Sawit,717826,204896,Sumatera
+SulawesiBarat,Majene,0,20,412,0,151100,Lain-lain,89405,0,Sulawesi
+SulawesiBarat,Mamasa,0,20,411,0,140100,Lain-lain,292832,0,Sulawesi
+SulawesiBarat,Mamuju,1,18,842,1,231300,Lain-lain,739902,0,Sulawesi
+SulawesiBarat,Mamuju Utara,1,14,370,0,134400,Sawit,278264,59933,Sulawesi
+SulawesiBarat,Polewali Mandar,0,20,954,1,396100,Lain-lain,205602,1951,Sulawesi
+SulawesiSelatan,Bantaeng,0,20,698,0,177300,Lain-lain,39541,0,Sulawesi
+SulawesiSelatan,Barru,0,20,702,1,166500,Lain-lain,118285,0,Sulawesi
+SulawesiSelatan,Bone,0,20,2979,1,720000,Lain-lain,457148,0,Sulawesi
+SulawesiSelatan,Bulukumba,0,20,1565,0,395800,Lain-lain,115327,0,Sulawesi
+SulawesiSelatan,Enrekang,0,20,725,0,190900,Lain-lain,180474,200,Sulawesi
+SulawesiSelatan,Gowa,0,20,1830,0,655000,Lain-lain,179156,0,Sulawesi
+SulawesiSelatan,Jeneponto,0,20,943,0,343800,Lain-lain,79506,0,Sulawesi
+SulawesiSelatan,Kepulauan Selayar,0,20,442,1,122400,Lain-lain,116468,0,Sulawesi
+SulawesiSelatan,Luwu,1,15,1530,1,333500,Lain-lain,283621,198,Sulawesi
+SulawesiSelatan,Luwu Timur,1,16,4321,1,243800,Lain-lain,660195,7563,Sulawesi
+SulawesiSelatan,Luwu Utara,0,20,1211,0,288400,Lain-lain,751159,23413,Sulawesi
+SulawesiSelatan,Makassar,0,20,13143,0,1342800,Tidak ada,18279,0,Sulawesi
+SulawesiSelatan,Maros,0,20,1064,1,320100,Lain-lain,143658,0,Sulawesi
+SulawesiSelatan,Palopo,0,20,774,0,148400,Lain-lain,27763,4,Sulawesi
+SulawesiSelatan,Pangkajene Kepulauan,0,20,2145,1,306700,Lain-lain,87916,0,Sulawesi
+SulawesiSelatan,Parepare,0,20,679,0,129700,Tidak ada,8738,0,Sulawesi
+SulawesiSelatan,Pinrang,1,20,2199,0,352200,Lain-lain,189705,741,Sulawesi
+SulawesiSelatan,Sidenreng Rappang,1,19,1301,0,272800,Lain-lain,196051,234,Sulawesi
+SulawesiSelatan,Sinjai,0,20,1062,1,229600,Lain-lain,86574,0,Sulawesi
+SulawesiSelatan,Soppeng,0,20,1135,1,224600,Lain-lain,135466,40,Sulawesi
+SulawesiSelatan,Takalar,0,20,838,0,270500,Lain-lain,57210,0,Sulawesi
+SulawesiSelatan,Tana Toraja,0,20,1227,1,221800,Lain-lain,199748,0,Sulawesi
+SulawesiSelatan,Toraja Utara,0,20,642,1,217500,Lain-lain,122484,0,Sulawesi
+SulawesiSelatan,Wajo,1,16,2079,0,386300,Lain-lain,247970,709,Sulawesi
+SulawesiTengah,Banggai,0,20,1248,1,323600,Lain-lain,820676,14154,Sulawesi
+SulawesiTengah,Banggai Kepulauan,1,19,465,0,171600,Lain-lain,297376,0,Sulawesi
+SulawesiTengah,Buol,1,20,416,1,132300,Sawit,380281,7915,Sulawesi
+SulawesiTengah,Donggala,0,20,2090,1,277600,Lain-lain,482374,10810,Sulawesi
+SulawesiTengah,Morowali,0,20,949,1,206300,Sawit,1288517,16330,Sulawesi
+SulawesiTengah,Palu,0,20,1789,0,336500,Tidak ada,38694,0,Sulawesi
+SulawesiTengah,Parigi Moutong,1,20,1935,1,413600,Lain-lain,563761,447,Sulawesi
+SulawesiTengah,Poso,0,20,711,0,209200,Lain-lain,716890,1026,Sulawesi
+SulawesiTengah,Sigi,0,20,1486,0,215000,Lain-lain,537964,0,Sulawesi
+SulawesiTengah,Tojo Una-Una,1,13,323,1,137800,Lain-lain,528112,0,Sulawesi
+SulawesiTengah,Toli-Toli,0,20,860,1,211300,Lain-lain,349991,289,Sulawesi
+SulawesiTenggara,Bau-Bau,1,20,470,1,137000,Lain-lain,28540,0,Sulawesi
+SulawesiTenggara,Bombana,1,17,272,1,139000,Lain-lain,326653,1545,Sulawesi
+SulawesiTenggara,Buton,0,20,448,1,94000,Lain-lain,296897,0,Sulawesi
+SulawesiTenggara,Buton Utara,0,20,284,1,55000,Lain-lain,164470,0,Sulawesi
+SulawesiTenggara,Kendari,1,13,1165,0,290000,Lain-lain,26369,0,Sulawesi
+SulawesiTenggara,Kolaka,1,16,1962,1,209000,Lain-lain,651242,4924,Sulawesi
+SulawesiTenggara,Kolaka Utara,0,20,612,1,121000,Lain-lain,320201,0,Sulawesi
+SulawesiTenggara,Konawe,0,20,841,1,213000,Lain-lain,571874,931,Sulawesi
+SulawesiTenggara,Konawe Selatan,1,13,632,1,265000,Lain-lain,412265,961,Sulawesi
+SulawesiTenggara,Konawe Utara,0,20,278,1,52000,Lain-lain,463200,245,Sulawesi
+SulawesiTenggara,Muna,1,11,978,0,197000,Lain-lain,266119,33,Sulawesi
+SulawesiTenggara,Wakatobi,0,20,159,0,93000,Lain-lain,48440,0,Sulawesi
+SulawesiUtara,Bitung,0,20,1576,0,187700,Lain-lain,31424,180,Sulawesi
+SulawesiUtara,Bolaang Mongondow,0,20,1764,1,213500,Lain-lain,328138,5750,Sulawesi
+SulawesiUtara,Bolaang Mongondow Selatan,0,20,252,0,57000,Lain-lain,175298,2660,Sulawesi
+SulawesiUtara,Bolaang Mongondow Timur,0,20,363,1,63700,Lain-lain,86631,5160,Sulawesi
+SulawesiUtara,Bolaang Mongondow Utara,0,20,311,0,70700,Lain-lain,159863,350,Sulawesi
+SulawesiUtara,Kepulauan Sangihe,0,20,771,0,126100,Lain-lain,59749,4190,Sulawesi
+SulawesiUtara,Kepulauan Talaud,0,20,310,0,83400,Lain-lain,99688,3370,Sulawesi
+SulawesiUtara,Kotamobagu,0,20,374,0,107500,Lain-lain,5041,370,Sulawesi
+SulawesiUtara,Manado,0,20,3656,0,410500,Lain-lain,16160,20,Sulawesi
+SulawesiUtara,Minahasa,0,20,1560,0,310400,Sawit,114403,18020,Sulawesi
+SulawesiUtara,Minahasa Selatan,0,20,1574,1,195553,Lain-lain,147038,20260,Sulawesi
+SulawesiUtara,Minahasa Tenggara,0,20,719,1,100400,Lain-lain,70112,6190,Sulawesi
+SulawesiUtara,Minahasa Utara,0,20,961,0,188900,Lain-lain,98665,2820,Sulawesi
+SulawesiUtara,Siau Tagulandang Biaro,0,20,251,0,63800,Lain-lain,21879,470,Sulawesi
+SulawesiUtara,Tomohon,0,20,466,0,91600,Lain-lain,14679,1610,Sulawesi
+SumateraBarat,Agam,1,20,2191,1,454900,Lain-lain,220953,19877,Sumatera
+SumateraBarat,Bukittinggi,0,20,720,0,111300,Lain-lain,2381,0,Sumatera
+SumateraBarat,Dharmas Raya,1,8,802,1,191400,Karet,285981,32743.64,Sumatera
+SumateraBarat,Kepulauan Mentawai,0,20,415,0,76200,Lain-lain,593392,0,Sumatera
+SumateraBarat,Kota Solok,0,20,372,0,59400,Lain-lain,6080,6,Sumatera
+SumateraBarat,Lima Puluh Kota,0,20,2009,1,348600,Karet,324793,3012,Sumatera
+SumateraBarat,Padang,0,20,8653,0,833600,Lain-lain,68483,3,Sumatera
+SumateraBarat,Padang Panjang,0,20,294,0,47000,Lain-lain,2109,0,Sumatera
+SumateraBarat,Padang Pariaman,0,20,1793,0,391100,Lain-lain,134573,1262,Sumatera
+SumateraBarat,Pariaman,0,20,536,0,79000,Lain-lain,6518,69.4,Sumatera
+SumateraBarat,Pasaman,0,20,968,1,253300,Karet,389053,4883.5,Sumatera
+SumateraBarat,Pasaman Barat,1,9,1867,1,365100,Sawit,361656,126761,Sumatera
+SumateraBarat,Payakumbuh,0,20,609,0,116800,Lain-lain,7509,0,Sumatera
+SumateraBarat,Pesisir Selatan,1,13,1547,1,429300,Sawit,597449,42493.2,Sumatera
+SumateraBarat,Sawahlunto,0,20,436,1,56900,Lain-lain,23685,138.7,Sumatera
+SumateraBarat,Sijunjung,1,16,972,1,201800,Karet,302617,9958.25,Sumatera
+SumateraBarat,Solok,0,20,1519,1,348600,Lain-lain,323943,17.5,Sumatera
+SumateraBarat,Solok Selatan,1,16,460,1,144300,Karet,354653,9398,Sumatera
+SumateraBarat,Tanah Datar,0,20,1863,0,338500,Lain-lain,131233,7.5,Sumatera
+SumateraSelatan,Banyuasin,1,8,3420,1,750100,Sawit,1091172,27540,Sumatera
+SumateraSelatan,Empat Lawang,1,15,832,1,221200,Lain-lain,235563,1400,Sumatera
+SumateraSelatan,Lahat,1,9,2676,1,370000,Lain-lain,412552,8980,Sumatera
+SumateraSelatan,Lubuk Linggau,1,14,789,0,201300,Karet,36004,730,Sumatera
+SumateraSelatan,Muara Enim,1,6,6279,1,716700,Sawit,803703,0,Sumatera
+SumateraSelatan,Musi Banyuasin,1,6,9696,1,561500,Sawit,1421379,52070,Sumatera
+SumateraSelatan,Musi Rawas,1,9,2687,1,525500,Sawit,1173052,37600,Sumatera
+SumateraSelatan,Ogan Ilir,1,8,1291,1,380900,Karet,232798,4140,Sumatera
+SumateraSelatan,Ogan Komering Ilir,1,6,2369,1,727400,Sawit,1760393,0,Sumatera
+SumateraSelatan,Ogan Komering Ulu,1,8,2161,1,324100,Sawit,371070,2280,Sumatera
+SumateraSelatan,Ogan Komering Ulu Selatan,1,17,903,1,318400,Karet,438748,2850,Sumatera
+SumateraSelatan,Ogan Komering Ulu Timur,1,5,1666,1,610000,Karet,332148,0,Sumatera
+SumateraSelatan,Pagar Alam,0,20,482,0,126200,Lain-lain,58741,30,Sumatera
+SumateraSelatan,Palembang,1,12,12226,0,1455300,Karet,35705,280,Sumatera
+SumateraSelatan,Prabumulih,1,6,1060,1,162000,Karet,38274,970,Sumatera
+SumateraUtara,Asahan,1,7,9999,0,670400,Sawit,353955,77290,Sumatera
+SumateraUtara,Batu Bara,1,9,6502,0,377200,Sawit,88127,10040,Sumatera
+SumateraUtara,Dairi,1,19,1551,0,270700,Lain-lain,197377,580,Sumatera
+SumateraUtara,Deli Serdang,1,16,10478,0,1799300,Sawit,253859,14190,Sumatera
+SumateraUtara,Gunungsitoli,0,20,2276,0,126600,Karet,30991,0,Sumatera
+SumateraUtara,Humbang Hasundutan,1,20,723,0,172300,Lain-lain,250071,370,Sumatera
+SumateraUtara,Karo,1,19,2484,0,352600,Lain-lain,213013,1720,Sumatera
+SumateraUtara,Kota Binjai,0,20,1455,0,247100,Tidak ada,9403,0,Sumatera
+SumateraUtara,Kota Medan,0,20,23623,0,2103800,Tidak ada,28306,0,Sumatera
+SumateraUtara,Kota Tanjungbalai,1,14,1096,0,155000,Tidak ada,5961,0,Sumatera
+SumateraUtara,Labuhan Batu,1,6,6732,0,417100,Sawit,260085,35590,Sumatera
+SumateraUtara,Labuhan Batu Selatan,1,6,2685,0,279200,Sawit,287935,43010,Sumatera
+SumateraUtara,Labuhan Batu Utara,1,11,2993,1,331900,Sawit,337757,72180,Sumatera
+SumateraUtara,Langkat,1,15,5532,0,970100,Sawit,610701,47260,Sumatera
+SumateraUtara,Mandailing Natal,1,10,1410,1,406300,Karet,635703,19090,Sumatera
+SumateraUtara,Nias,0,20,1611,0,135800,Lain-lain,83454,0,Sumatera
+SumateraUtara,Nias Barat,0,20,239,0,78000,Karet,47508,0,Sumatera
+SumateraUtara,Nias Selatan,0,20,1022,0,290600,Lain-lain,246950,950,Sumatera
+SumateraUtara,Nias Utara,0,20,459,0,127600,Lain-lain,118518,0,Sumatera
+SumateraUtara,Padang Lawas,1,6,661,0,226800,Sawit,366372,34700,Sumatera
+SumateraUtara,Padang Lawas Utara,1,11,676,0,224900,Karet,379555,27910,Sumatera
+SumateraUtara,Padang Sidempuan,0,20,671,0,192400,Sawit,13403,100,Sumatera
+SumateraUtara,Pakpak Barat,0,20,116,0,40700,Lain-lain,130479,1350,Sumatera
+SumateraUtara,Pematang Siantar,1,13,1465,0,235400,Tidak ada,7497,0,Sumatera
+SumateraUtara,Samosir,1,11,810,0,120000,Lain-lain,123319,0,Sumatera
+SumateraUtara,Serdang Bedagai,1,9,3191,0,595800,Sawit,184921,13880,Sumatera
+SumateraUtara,Sibolga,0,20,540,0,84700,Tidak ada,1082,0,Sumatera
+SumateraUtara,Simalungun,1,10,4240,0,819600,Sawit,422883,30390,Sumatera
+SumateraUtara,Tapanuli Selatan,1,12,2500,0,264500,Karet,405246,6660,Sumatera
+SumateraUtara,Tapanuli Tengah,1,12,846,0,312800,Karet,230174,3640,Sumatera
+SumateraUtara,Tapanuli Utara,0,20,1173,0,280100,Lain-lain,368318,40,Sumatera
+SumateraUtara,Tebing Tinggi,1,15,840,0,145800,Tidak ada,3952,0,Sumatera
+SumateraUtara,Toba Samosir,0,20,1289,0,173600,Lain-lain,211644,1130,Sumatera
+Yogyakarta,Bantul,0,20,3080,0,911503,Lain-lain,51543,0,Jawa
+Yogyakarta,Gunung Kidul,0,20,2613,0,675382,Lain-lain,147326,0,Jawa
+Yogyakarta,Kota Yogyakarta,0,20,4195,0,388627,Lain-lain,3291,0,Jawa
+Yogyakarta,Kulon Progo,0,20,1399,1,388869,Lain-lain,57922,0,Jawa
+Yogyakarta,Sleman,0,20,4837,0,1093110,Lain-lain,57411,0,Jawa
