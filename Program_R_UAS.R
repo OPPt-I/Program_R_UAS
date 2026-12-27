@@ -1,5 +1,8 @@
-# Tugas UAS Mathematical Modelling - Group D
-# Grace Natasha Ivana, I Gede Putu Oka Pramana Putra, Vione Cheneva Sinando, Timothy Rusman
+# Tugas UAS - Pemodelan Matematis - Group D
+# Grace Natasha Ivana (6162301020) 
+# I Gede Putu Oka Pramana Putra (6162301052) 
+# Vione Cheneva Sinando (6162401010) 
+# Timothy Rusman (6162401014)
 #
 # Model survival spasial deforestasi (skripsi N. F. Enrico, 2026)
 # ditambah variabel luas kebakaran
