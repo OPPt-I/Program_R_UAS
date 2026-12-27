@@ -1,4 +1,4 @@
-# Program R UAS Mathematical Modelling - Group D
+# Program R UAS - Pemodelan Matematis - Group D
 
 Program ini dibuat untuk tugas UAS Mathematical Modelling, Universitas Katolik Parahyangan, 2026/2027.
 
@@ -8,10 +8,10 @@ Kode programnya ada di [Program_R_UAS.R](Program_R_UAS.R).
 
 ## Anggota
 
-- Grace Natasha Ivana
-- I Gede Putu Oka Pramana Putra
-- Vione Cheneva Sinando
-- Timothy Rusman
+- Grace Natasha Ivana (6162301020)
+- I Gede Putu Oka Pramana Putra (6162301052) 
+- Vione Cheneva Sinando (6162401010)
+- Timothy Rusman (6162401014)
 
 ## Data
 
