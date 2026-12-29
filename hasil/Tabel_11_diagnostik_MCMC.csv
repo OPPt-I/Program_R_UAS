@@ -1,0 +1,869 @@
+"model","versi","jenis","parameter","provinsi","Rhat","ESS"
+"CPH 1","awal","alpha/beta/sigma","beta1",NA,1.00015570941985,2431.08577809743
+"CPH 1","awal","alpha/beta/sigma","beta2",NA,1.00238994580632,750.762386619053
+"CPH 1","awal","alpha/beta/sigma","beta3",NA,1.00306270980487,753.544910742122
+"CPH 1","awal","alpha/beta/sigma","beta4",NA,1.00292740354507,851.146754032582
+"CPH 1","awal","alpha/beta/sigma","beta5",NA,1.00308797522313,991.668113320604
+"CPH 1","awal","alpha/beta/sigma","beta6",NA,1.00441644623814,1200.27251007138
+"CPH 1","awal","alpha/beta/sigma","beta7",NA,1.00026032404436,3937.45944072792
+"CPH 1","awal","alpha/beta/sigma","beta8",NA,1.0006458786855,3605.03201822808
+"CPH 1","awal","alpha/beta/sigma","beta9",NA,1.00027294263184,4706.98357114154
+"CPH 1","awal","alpha/beta/sigma","beta10",NA,1.00055616198147,4037.8567333744
+"CPH 1","awal","alpha/beta/sigma","beta11",NA,1.00018319116267,3254.50696282955
+"CPH 1","awal","alpha/beta/sigma","beta12",NA,1.00022140503934,4093.31866475698
+"CPH 1","awal","u","u_1","Aceh",1.01296556510043,255.6962680487
+"CPH 1","awal","u","u_4","Banten",1.00179058013373,2667.40025645914
+"CPH 1","awal","u","u_5","Bengkulu",1.00809165767664,396.530018857071
+"CPH 1","awal","u","u_6","DKI Jakarta",1.00128504860361,1755.14488804704
+"CPH 1","awal","u","u_7","Gorontalo",1.003534228093,984.756673275344
+"CPH 1","awal","u","u_8","Jambi",1.00619538443635,501.87287169758
+"CPH 1","awal","u","u_9","Jawa Barat",1.00076005465213,2181.62073634145
+"CPH 1","awal","u","u_10","Jawa Tengah",1.0070244235911,1049.15333553572
+"CPH 1","awal","u","u_11","Jawa Timur",1.00033278388266,2556.63566420468
+"CPH 1","awal","u","u_12","Kalimantan Barat",1.00018995980651,11180.6455297869
+"CPH 1","awal","u","u_13","Kalimantan Selatan",1.00245291824974,924.043364594662
+"CPH 1","awal","u","u_14","Kalimantan Tengah",1.00027561171918,11685.2071296784
+"CPH 1","awal","u","u_15","Kalimantan Timur",1.00033698055333,5741.44215532439
+"CPH 1","awal","u","u_16","Kalimantan Utara",1.00164976478917,3298.04253431714
+"CPH 1","awal","u","u_18","Lampung",1.00181273739752,1959.15325335041
+"CPH 1","awal","u","u_23","Papua",1.00187343581256,1482.12092858824
+"CPH 1","awal","u","u_24","Papua Barat",1.00187343581256,1482.12092858824
+"CPH 1","awal","u","u_25","Riau",1.01601573077986,121.391341150134
+"CPH 1","awal","u","u_26","Sulawesi Barat",1.00302383469835,3139.31178341463
+"CPH 1","awal","u","u_27","Sulawesi Selatan",1.00159800228447,4497.16682986758
+"CPH 1","awal","u","u_28","Sulawesi Tengah",1.00351126207546,2114.7033087037
+"CPH 1","awal","u","u_29","Sulawesi Tenggara",1.01349734145655,246.837896418817
+"CPH 1","awal","u","u_30","Sulawesi Utara",1.01717335404319,219.489991205324
+"CPH 1","awal","u","u_31","Sumatera Barat",1.01070759251663,159.248247063448
+"CPH 1","awal","u","u_32","Sumatera Selatan",1.00930578353499,343.38956299777
+"CPH 1","awal","u","u_33","Sumatera Utara",1.00509674124478,763.257517525983
+"CPH 1","awal","u","u_34","Yogyakarta",1.00027555827697,2260.69867645906
+"CPH 1","awal","v","v_1","Aceh",1.00810436227314,466.533510654752
+"CPH 1","awal","v","v_2","Bali",1.00046479770385,4370.22453803223
+"CPH 1","awal","v","v_3","Bangka Belitung",1.00156366956997,1935.15691805073
+"CPH 1","awal","v","v_4","Banten",1.00036141469582,3705.2708165534
+"CPH 1","awal","v","v_5","Bengkulu",1.00270515444067,1317.03022354397
+"CPH 1","awal","v","v_6","DKI Jakarta",1.00048843132928,4072.46620029576
+"CPH 1","awal","v","v_7","Gorontalo",1.00031990583294,2332.95762929472
+"CPH 1","awal","v","v_8","Jambi",1.00082238075025,2929.28178876102
+"CPH 1","awal","v","v_9","Jawa Barat",1.00024884369695,4078.19751257316
+"CPH 1","awal","v","v_10","Jawa Tengah",1.00081336605057,2646.46223118724
+"CPH 1","awal","v","v_11","Jawa Timur",1.00034245219369,4150.12185890769
+"CPH 1","awal","v","v_12","Kalimantan Barat",1.00002331522405,10579.4712341832
+"CPH 1","awal","v","v_13","Kalimantan Selatan",1.00160145435662,4219.35500191628
+"CPH 1","awal","v","v_14","Kalimantan Tengah",1.00005791935624,11845.396701505
+"CPH 1","awal","v","v_15","Kalimantan Timur",0.999975644731567,10331.3184446092
+"CPH 1","awal","v","v_16","Kalimantan Utara",1.00075693816515,7332.60037295517
+"CPH 1","awal","v","v_17","Kepulauan Riau",1.00076865828275,3908.66855764181
+"CPH 1","awal","v","v_18","Lampung",1.00059813702735,3071.08406616826
+"CPH 1","awal","v","v_19","Maluku",1.00055537324969,4590.18424815924
+"CPH 1","awal","v","v_20","Maluku Utara",1.00064539279183,5098.16747296291
+"CPH 1","awal","v","v_21","Nusa Tenggara Barat",1.00025850788883,3189.2514782145
+"CPH 1","awal","v","v_22","Nusa Tenggara Timur",0.999949009707355,4168.80243191552
+"CPH 1","awal","v","v_23","Papua",1.00101059863183,5474.56934918128
+"CPH 1","awal","v","v_24","Papua Barat",1.00099921667838,5859.71778918724
+"CPH 1","awal","v","v_25","Riau",1.0123748626804,190.511607969059
+"CPH 1","awal","v","v_26","Sulawesi Barat",1.00012907168484,5950.29458746952
+"CPH 1","awal","v","v_27","Sulawesi Selatan",1.00030665011246,6763.48810774785
+"CPH 1","awal","v","v_28","Sulawesi Tengah",1.00005685018521,5828.61580740145
+"CPH 1","awal","v","v_29","Sulawesi Tenggara",1.00363541259901,1164.86015412838
+"CPH 1","awal","v","v_30","Sulawesi Utara",1.00360531680834,648.452368624686
+"CPH 1","awal","v","v_31","Sumatera Barat",1.00737781961232,409.907833570832
+"CPH 1","awal","v","v_32","Sumatera Selatan",1.00281088889484,1194.56878065499
+"CPH 1","awal","v","v_33","Sumatera Utara",1.00155396537199,1811.50064483303
+"CPH 1","awal","v","v_34","Yogyakarta",1.00069737217943,4467.63216011028
+"CPH 1","awal","tau_u2","tau_u2",NA,1.01221267003757,547.38875871389
+"CPH 1","awal","tau_v2","tau_v2",NA,1.01028716057015,263.847402330878
+"CPH 1","awal","u+v","u+v_1","Aceh",1.00020174242918,3720.66416499148
+"CPH 1","awal","u+v","u+v_2","Bali",1.00046479770385,4370.22453803223
+"CPH 1","awal","u+v","u+v_3","Bangka Belitung",1.00156366956997,1935.15691805073
+"CPH 1","awal","u+v","u+v_4","Banten",1.00153810973119,2728.60558302465
+"CPH 1","awal","u+v","u+v_5","Bengkulu",1.00001069126742,4078.14444216943
+"CPH 1","awal","u+v","u+v_6","DKI Jakarta",1.00087333854982,2536.10318972546
+"CPH 1","awal","u+v","u+v_7","Gorontalo",1.00022798241051,4582.20235722951
+"CPH 1","awal","u+v","u+v_8","Jambi",1.00034460499142,3625.23494862887
+"CPH 1","awal","u+v","u+v_9","Jawa Barat",1.00043155882546,3093.26081273231
+"CPH 1","awal","u+v","u+v_10","Jawa Tengah",1.00036304491951,2711.50526185094
+"CPH 1","awal","u+v","u+v_11","Jawa Timur",1.00058479529601,2795.75099728474
+"CPH 1","awal","u+v","u+v_12","Kalimantan Barat",1.00004476077878,8380.74651751291
+"CPH 1","awal","u+v","u+v_13","Kalimantan Selatan",1.00050669190521,5731.35641026721
+"CPH 1","awal","u+v","u+v_14","Kalimantan Tengah",1.00021449658074,10015.6625630896
+"CPH 1","awal","u+v","u+v_15","Kalimantan Timur",0.999962320412127,8646.96979066155
+"CPH 1","awal","u+v","u+v_16","Kalimantan Utara",1.00085871112803,5801.38744082338
+"CPH 1","awal","u+v","u+v_17","Kepulauan Riau",1.00076865828275,3908.66855764181
+"CPH 1","awal","u+v","u+v_18","Lampung",1.00009822057348,3797.27448809599
+"CPH 1","awal","u+v","u+v_19","Maluku",1.00055537324969,4590.18424815924
+"CPH 1","awal","u+v","u+v_20","Maluku Utara",1.00064539279183,5098.16747296291
+"CPH 1","awal","u+v","u+v_21","Nusa Tenggara Barat",1.00025850788883,3189.2514782145
+"CPH 1","awal","u+v","u+v_22","Nusa Tenggara Timur",0.999949009707355,4168.80243191552
+"CPH 1","awal","u+v","u+v_23","Papua",1.00149415099496,3088.78428105346
+"CPH 1","awal","u+v","u+v_24","Papua Barat",1.00147028340832,3365.15721505134
+"CPH 1","awal","u+v","u+v_25","Riau",1.00057241061181,2451.56339303476
+"CPH 1","awal","u+v","u+v_26","Sulawesi Barat",1.00062571019059,4436.83003814766
+"CPH 1","awal","u+v","u+v_27","Sulawesi Selatan",1.00084437421363,4592.79896131956
+"CPH 1","awal","u+v","u+v_28","Sulawesi Tengah",1.00019953877594,4386.71022246683
+"CPH 1","awal","u+v","u+v_29","Sulawesi Tenggara",1.00106544157686,4624.66664507082
+"CPH 1","awal","u+v","u+v_30","Sulawesi Utara",1.00628775330421,1885.64733830382
+"CPH 1","awal","u+v","u+v_31","Sumatera Barat",1.00034460341613,3564.76802155885
+"CPH 1","awal","u+v","u+v_32","Sumatera Selatan",1.00022964152231,3862.37948403929
+"CPH 1","awal","u+v","u+v_33","Sumatera Utara",0.999966325893777,3675.39317195866
+"CPH 1","awal","u+v","u+v_34","Yogyakarta",1.00086208145794,2659.41327227742
+"CPH 1","terbakar","alpha/beta/sigma","beta1",NA,1.00076424615895,2689.00289327334
+"CPH 1","terbakar","alpha/beta/sigma","beta2",NA,1.00545010374476,723.167942587595
+"CPH 1","terbakar","alpha/beta/sigma","beta3",NA,1.00385968781476,815.605754564964
+"CPH 1","terbakar","alpha/beta/sigma","beta4",NA,1.00414476155189,818.026307636414
+"CPH 1","terbakar","alpha/beta/sigma","beta5",NA,1.00325833916109,968.72157883238
+"CPH 1","terbakar","alpha/beta/sigma","beta6",NA,1.0017871685037,1146.32356519006
+"CPH 1","terbakar","alpha/beta/sigma","beta7",NA,1.00021698886047,3681.98319872117
+"CPH 1","terbakar","alpha/beta/sigma","beta8",NA,1.00172920079091,2561.48902671883
+"CPH 1","terbakar","alpha/beta/sigma","beta9",NA,1.0017268699762,2849.49452919093
+"CPH 1","terbakar","alpha/beta/sigma","beta10",NA,1.00014145646149,3533.79317093519
+"CPH 1","terbakar","alpha/beta/sigma","beta11",NA,1.00148383983725,3047.00006432555
+"CPH 1","terbakar","alpha/beta/sigma","beta12",NA,1.00076058438163,3055.07250861198
+"CPH 1","terbakar","alpha/beta/sigma","beta13",NA,1.00273158233469,1378.67486796859
+"CPH 1","terbakar","u","u_1","Aceh",1.00401261576766,332.845087233913
+"CPH 1","terbakar","u","u_4","Banten",1.0023340212675,1871.86824400638
+"CPH 1","terbakar","u","u_5","Bengkulu",1.0017108579199,1131.02958461892
+"CPH 1","terbakar","u","u_6","DKI Jakarta",1.0095590209669,2140.85799781474
+"CPH 1","terbakar","u","u_7","Gorontalo",1.00003765964135,1905.85258726284
+"CPH 1","terbakar","u","u_8","Jambi",1.00111694109455,464.734266399872
+"CPH 1","terbakar","u","u_9","Jawa Barat",1.00093320635008,1803.01900423586
+"CPH 1","terbakar","u","u_10","Jawa Tengah",1.00665227569475,918.672578684042
+"CPH 1","terbakar","u","u_11","Jawa Timur",1.00089888233136,2559.15236977254
+"CPH 1","terbakar","u","u_12","Kalimantan Barat",1.0000524657296,3580.32619355651
+"CPH 1","terbakar","u","u_13","Kalimantan Selatan",1.0005181876948,4082.20206767174
+"CPH 1","terbakar","u","u_14","Kalimantan Tengah",1.00049032951002,510.671992946895
+"CPH 1","terbakar","u","u_15","Kalimantan Timur",1.00002547639057,1671.06098640951
+"CPH 1","terbakar","u","u_16","Kalimantan Utara",1.00012544721057,645.162810148725
+"CPH 1","terbakar","u","u_18","Lampung",1.00021562938367,2365.78411726855
+"CPH 1","terbakar","u","u_23","Papua",0.999905834208937,2687.53779530783
+"CPH 1","terbakar","u","u_24","Papua Barat",0.999905834208937,2687.53779530783
+"CPH 1","terbakar","u","u_25","Riau",1.00738352318931,163.815018080661
+"CPH 1","terbakar","u","u_26","Sulawesi Barat",1.00041091043761,3077.10259819741
+"CPH 1","terbakar","u","u_27","Sulawesi Selatan",1.00014894057474,4209.95207675423
+"CPH 1","terbakar","u","u_28","Sulawesi Tengah",1.00019025861136,2025.57092994493
+"CPH 1","terbakar","u","u_29","Sulawesi Tenggara",1.00355802692844,327.576275514885
+"CPH 1","terbakar","u","u_30","Sulawesi Utara",1.00174777434783,325.625115636155
+"CPH 1","terbakar","u","u_31","Sumatera Barat",1.00761717820211,285.28124057393
+"CPH 1","terbakar","u","u_32","Sumatera Selatan",1.00464310901193,1559.3757244538
+"CPH 1","terbakar","u","u_33","Sumatera Utara",1.00124850981909,1079.47282062939
+"CPH 1","terbakar","u","u_34","Yogyakarta",1.00604973703059,1983.76393166215
+"CPH 1","terbakar","v","v_1","Aceh",1.0027716674847,585.800301636024
+"CPH 1","terbakar","v","v_2","Bali",0.999925312954209,4128.85217008833
+"CPH 1","terbakar","v","v_3","Bangka Belitung",1.00167546133947,978.168399205089
+"CPH 1","terbakar","v","v_4","Banten",1.00079018957795,4135.23639547828
+"CPH 1","terbakar","v","v_5","Bengkulu",1.00114400220558,2936.34085091252
+"CPH 1","terbakar","v","v_6","DKI Jakarta",1.00027869578992,4423.20970408607
+"CPH 1","terbakar","v","v_7","Gorontalo",1.0015608341899,2272.42681471283
+"CPH 1","terbakar","v","v_8","Jambi",1.00082640929168,1507.51593976024
+"CPH 1","terbakar","v","v_9","Jawa Barat",1.00203701120061,3864.99181052364
+"CPH 1","terbakar","v","v_10","Jawa Tengah",1.001425484236,2605.38761835916
+"CPH 1","terbakar","v","v_11","Jawa Timur",1.00030762546642,5247.86812920283
+"CPH 1","terbakar","v","v_12","Kalimantan Barat",1.00009000932469,10274.9845885333
+"CPH 1","terbakar","v","v_13","Kalimantan Selatan",1.00006464491615,7773.12222318247
+"CPH 1","terbakar","v","v_14","Kalimantan Tengah",1.00105337475892,994.164665078956
+"CPH 1","terbakar","v","v_15","Kalimantan Timur",1.00069688858623,2796.24804049872
+"CPH 1","terbakar","v","v_16","Kalimantan Utara",1.00032624762897,1113.8031696409
+"CPH 1","terbakar","v","v_17","Kepulauan Riau",0.999944453422109,3535.61523645266
+"CPH 1","terbakar","v","v_18","Lampung",1.00045087660303,3922.52070224776
+"CPH 1","terbakar","v","v_19","Maluku",1.00003509496703,4008.61585953068
+"CPH 1","terbakar","v","v_20","Maluku Utara",0.999924549190941,4097.06151769355
+"CPH 1","terbakar","v","v_21","Nusa Tenggara Barat",1.00094586340418,2343.10455582705
+"CPH 1","terbakar","v","v_22","Nusa Tenggara Timur",1.00040570545656,3350.67496017512
+"CPH 1","terbakar","v","v_23","Papua",1.0003502922597,6585.33718250147
+"CPH 1","terbakar","v","v_24","Papua Barat",1.00003798182795,6371.75036206854
+"CPH 1","terbakar","v","v_25","Riau",1.00331635267868,316.240929899659
+"CPH 1","terbakar","v","v_26","Sulawesi Barat",1.00070438581467,5564.67226508882
+"CPH 1","terbakar","v","v_27","Sulawesi Selatan",1.00002372259338,6125.26171635501
+"CPH 1","terbakar","v","v_28","Sulawesi Tengah",1.0000013410505,6587.10138458787
+"CPH 1","terbakar","v","v_29","Sulawesi Tenggara",1.00039508404813,1189.21323459881
+"CPH 1","terbakar","v","v_30","Sulawesi Utara",1.00095089197267,574.197423745722
+"CPH 1","terbakar","v","v_31","Sumatera Barat",1.00357899246306,486.754585513162
+"CPH 1","terbakar","v","v_32","Sumatera Selatan",1.00034735931389,3866.28504397647
+"CPH 1","terbakar","v","v_33","Sumatera Utara",1.00112903299088,2477.52114898067
+"CPH 1","terbakar","v","v_34","Yogyakarta",1.00047692487586,4513.17185958684
+"CPH 1","terbakar","tau_u2","tau_u2",NA,1.00130610655569,450.082126117725
+"CPH 1","terbakar","tau_v2","tau_v2",NA,1.01031616509634,195.634861044641
+"CPH 1","terbakar","u+v","u+v_1","Aceh",1.00026101090211,3894.20427993263
+"CPH 1","terbakar","u+v","u+v_2","Bali",0.999925312954209,4128.85217008833
+"CPH 1","terbakar","u+v","u+v_3","Bangka Belitung",1.00167546133947,978.168399205089
+"CPH 1","terbakar","u+v","u+v_4","Banten",1.00065797138636,2116.91294548786
+"CPH 1","terbakar","u+v","u+v_5","Bengkulu",1.00059905480064,3712.53409064816
+"CPH 1","terbakar","u+v","u+v_6","DKI Jakarta",1.00404284590412,2239.18108895456
+"CPH 1","terbakar","u+v","u+v_7","Gorontalo",1.00139024847681,3903.20471104721
+"CPH 1","terbakar","u+v","u+v_8","Jambi",0.999960742290553,3448.05930120377
+"CPH 1","terbakar","u+v","u+v_9","Jawa Barat",1.00063475396483,2338.98397046815
+"CPH 1","terbakar","u+v","u+v_10","Jawa Tengah",1.00116568650581,1864.74269265928
+"CPH 1","terbakar","u+v","u+v_11","Jawa Timur",1.0002650003323,2453.56302206202
+"CPH 1","terbakar","u+v","u+v_12","Kalimantan Barat",1.00034364032813,7774.26863471807
+"CPH 1","terbakar","u+v","u+v_13","Kalimantan Selatan",1.00030987603875,4755.6817480019
+"CPH 1","terbakar","u+v","u+v_14","Kalimantan Tengah",1.00195597145806,2237.4433526234
+"CPH 1","terbakar","u+v","u+v_15","Kalimantan Timur",1.00053479797366,4521.44409223672
+"CPH 1","terbakar","u+v","u+v_16","Kalimantan Utara",1.00081426782501,3243.8360678692
+"CPH 1","terbakar","u+v","u+v_17","Kepulauan Riau",0.999944453422109,3535.61523645266
+"CPH 1","terbakar","u+v","u+v_18","Lampung",1.00006830596846,3649.99503378517
+"CPH 1","terbakar","u+v","u+v_19","Maluku",1.00003509496703,4008.61585953068
+"CPH 1","terbakar","u+v","u+v_20","Maluku Utara",0.999924549190941,4097.06151769355
+"CPH 1","terbakar","u+v","u+v_21","Nusa Tenggara Barat",1.00094586340418,2343.10455582705
+"CPH 1","terbakar","u+v","u+v_22","Nusa Tenggara Timur",1.00040570545656,3350.67496017512
+"CPH 1","terbakar","u+v","u+v_23","Papua",1.00022449719991,3735.50545386567
+"CPH 1","terbakar","u+v","u+v_24","Papua Barat",0.999985969949124,3430.53590823127
+"CPH 1","terbakar","u+v","u+v_25","Riau",1.00229873806536,1947.89099314441
+"CPH 1","terbakar","u+v","u+v_26","Sulawesi Barat",1.00086227356174,3698.9155519264
+"CPH 1","terbakar","u+v","u+v_27","Sulawesi Selatan",1.00012284670996,4425.31641025517
+"CPH 1","terbakar","u+v","u+v_28","Sulawesi Tengah",0.999921893671288,4122.83302444422
+"CPH 1","terbakar","u+v","u+v_29","Sulawesi Tenggara",1.00181238697572,4021.5428517054
+"CPH 1","terbakar","u+v","u+v_30","Sulawesi Utara",1.0006742722185,1520.68398152454
+"CPH 1","terbakar","u+v","u+v_31","Sumatera Barat",1.00030847381864,2992.24087401863
+"CPH 1","terbakar","u+v","u+v_32","Sumatera Selatan",1.00172712916467,2223.0556160725
+"CPH 1","terbakar","u+v","u+v_33","Sumatera Utara",1.00016960241911,3830.1019405837
+"CPH 1","terbakar","u+v","u+v_34","Yogyakarta",1.00171522619363,2165.05588465454
+"CPH 2","awal","alpha/beta/sigma","beta1",NA,1.00049785191355,2726.71219439794
+"CPH 2","awal","alpha/beta/sigma","beta2",NA,1.00012489978948,3218.67290293808
+"CPH 2","awal","alpha/beta/sigma","beta3",NA,1.00026316290351,2414.71424489922
+"CPH 2","awal","u","u_1","Aceh",0.999929139913556,14156.95859253
+"CPH 2","awal","u","u_4","Banten",1.00015869386489,10818.7565295512
+"CPH 2","awal","u","u_5","Bengkulu",0.999986029808888,23431.8417587538
+"CPH 2","awal","u","u_6","DKI Jakarta",1.00009767818797,11668.8668158239
+"CPH 2","awal","u","u_7","Gorontalo",1.00005390965146,12685.4317278522
+"CPH 2","awal","u","u_8","Jambi",1.00002959074707,20167.149905164
+"CPH 2","awal","u","u_9","Jawa Barat",0.999997139037634,13494.5967336237
+"CPH 2","awal","u","u_10","Jawa Tengah",1.00028328683244,11872.5763428328
+"CPH 2","awal","u","u_11","Jawa Timur",0.999979370394053,13717.3514897386
+"CPH 2","awal","u","u_12","Kalimantan Barat",1.00004495011712,18819.1931962145
+"CPH 2","awal","u","u_13","Kalimantan Selatan",1.00012201739018,16731.4513999073
+"CPH 2","awal","u","u_14","Kalimantan Tengah",0.999988365662007,20299.4506129392
+"CPH 2","awal","u","u_15","Kalimantan Timur",0.999958155659518,16385.8633892697
+"CPH 2","awal","u","u_16","Kalimantan Utara",1.0000099411577,18518.400921542
+"CPH 2","awal","u","u_18","Lampung",1.00003401488508,17781.3862505761
+"CPH 2","awal","u","u_23","Papua",1.00014330833947,18613.0361451662
+"CPH 2","awal","u","u_24","Papua Barat",1.00014330833947,18613.0361451662
+"CPH 2","awal","u","u_25","Riau",1.00006456845268,10539.8279092415
+"CPH 2","awal","u","u_26","Sulawesi Barat",1.00007417347877,10290.8184162555
+"CPH 2","awal","u","u_27","Sulawesi Selatan",1.00010993439659,9302.81106671554
+"CPH 2","awal","u","u_28","Sulawesi Tengah",0.999954915260128,10482.2057821183
+"CPH 2","awal","u","u_29","Sulawesi Tenggara",1.00006730438652,7613.07405692372
+"CPH 2","awal","u","u_30","Sulawesi Utara",1.00006226178834,3244.84460974035
+"CPH 2","awal","u","u_31","Sumatera Barat",0.999905203795038,20467.5515583964
+"CPH 2","awal","u","u_32","Sumatera Selatan",0.999955231631692,22333.5119538237
+"CPH 2","awal","u","u_33","Sumatera Utara",1.00023304450831,21339.0360532129
+"CPH 2","awal","u","u_34","Yogyakarta",1.00002003180792,9818.58710579138
+"CPH 2","awal","v","v_1","Aceh",1.00031898267933,5777.34196545484
+"CPH 2","awal","v","v_2","Bali",1.0003890747072,3995.27799907508
+"CPH 2","awal","v","v_3","Bangka Belitung",1.00065249339481,3456.30969588912
+"CPH 2","awal","v","v_4","Banten",1.0003352265087,3687.92206024463
+"CPH 2","awal","v","v_5","Bengkulu",1.00063397075942,4927.32098602142
+"CPH 2","awal","v","v_6","DKI Jakarta",1.00037591240731,2813.51146419035
+"CPH 2","awal","v","v_7","Gorontalo",1.00045245812024,5096.62436582475
+"CPH 2","awal","v","v_8","Jambi",1.00090685234753,4560.13289026436
+"CPH 2","awal","v","v_9","Jawa Barat",1.00003061024371,4239.54641327561
+"CPH 2","awal","v","v_10","Jawa Tengah",1.00033855381592,4848.14626456984
+"CPH 2","awal","v","v_11","Jawa Timur",1.00025923134092,4238.18220531895
+"CPH 2","awal","v","v_12","Kalimantan Barat",1.00084990714681,3482.9532860848
+"CPH 2","awal","v","v_13","Kalimantan Selatan",1.00079382282828,4876.99296654702
+"CPH 2","awal","v","v_14","Kalimantan Tengah",1.00064975465137,4078.00814030716
+"CPH 2","awal","v","v_15","Kalimantan Timur",1.00021423996375,3567.09757462277
+"CPH 2","awal","v","v_16","Kalimantan Utara",1.0003376620413,5277.06910302083
+"CPH 2","awal","v","v_17","Kepulauan Riau",1.00050752679746,4736.03251633773
+"CPH 2","awal","v","v_18","Lampung",1.0000477562759,5459.43413626097
+"CPH 2","awal","v","v_19","Maluku",1.00033283869227,4356.73165411453
+"CPH 2","awal","v","v_20","Maluku Utara",1.00016379221667,3409.82148462701
+"CPH 2","awal","v","v_21","Nusa Tenggara Barat",1.00024245135336,4950.11929921962
+"CPH 2","awal","v","v_22","Nusa Tenggara Timur",1.00132101622088,3670.7441027549
+"CPH 2","awal","v","v_23","Papua",1.00012553560033,4008.28288331923
+"CPH 2","awal","v","v_24","Papua Barat",1.00037182201884,3887.20003268215
+"CPH 2","awal","v","v_25","Riau",1.00091704524241,4593.39892427417
+"CPH 2","awal","v","v_26","Sulawesi Barat",1.0001368566341,4623.36274602595
+"CPH 2","awal","v","v_27","Sulawesi Selatan",1.00040385401342,5245.96186007676
+"CPH 2","awal","v","v_28","Sulawesi Tengah",1.00054687892802,4967.42886754393
+"CPH 2","awal","v","v_29","Sulawesi Tenggara",1.00028266346208,4742.7285436857
+"CPH 2","awal","v","v_30","Sulawesi Utara",1.00121890841795,4285.56296263556
+"CPH 2","awal","v","v_31","Sumatera Barat",1.00029547632494,5091.53364486134
+"CPH 2","awal","v","v_32","Sumatera Selatan",1.00043877392013,4415.41643798324
+"CPH 2","awal","v","v_33","Sumatera Utara",1.00035735334912,5252.11087727945
+"CPH 2","awal","v","v_34","Yogyakarta",1.00063336628525,4094.30235903461
+"CPH 2","awal","tau_u2","tau_u2",NA,1.00070622565335,702.863170961001
+"CPH 2","awal","tau_v2","tau_v2",NA,1.00075710482301,2102.88177949684
+"CPH 2","awal","u+v","u+v_1","Aceh",1.00051733628817,4965.65484183228
+"CPH 2","awal","u+v","u+v_2","Bali",1.0003890747072,3995.27799907508
+"CPH 2","awal","u+v","u+v_3","Bangka Belitung",1.00065249339481,3456.30969588912
+"CPH 2","awal","u+v","u+v_4","Banten",1.00028444738671,3621.63520206296
+"CPH 2","awal","u+v","u+v_5","Bengkulu",1.00058382088722,4699.46670088164
+"CPH 2","awal","u+v","u+v_6","DKI Jakarta",1.0004456857604,2691.18070815403
+"CPH 2","awal","u+v","u+v_7","Gorontalo",1.00037388191093,4596.16213931489
+"CPH 2","awal","u+v","u+v_8","Jambi",1.00091982720245,4140.80086529523
+"CPH 2","awal","u+v","u+v_9","Jawa Barat",1.00005042272842,4126.36910903355
+"CPH 2","awal","u+v","u+v_10","Jawa Tengah",1.00031385468107,4582.14913751385
+"CPH 2","awal","u+v","u+v_11","Jawa Timur",1.00021467582893,3924.2205348635
+"CPH 2","awal","u+v","u+v_12","Kalimantan Barat",1.00122360538211,3110.05613844449
+"CPH 2","awal","u+v","u+v_13","Kalimantan Selatan",1.00058725235712,4312.48876641904
+"CPH 2","awal","u+v","u+v_14","Kalimantan Tengah",1.00060353848422,3812.27582018153
+"CPH 2","awal","u+v","u+v_15","Kalimantan Timur",1.00027968754082,3477.32588579203
+"CPH 2","awal","u+v","u+v_16","Kalimantan Utara",1.00031590633042,4600.75176894139
+"CPH 2","awal","u+v","u+v_17","Kepulauan Riau",1.00050752679746,4736.03251633773
+"CPH 2","awal","u+v","u+v_18","Lampung",1.00010062889772,4723.32580801171
+"CPH 2","awal","u+v","u+v_19","Maluku",1.00033283869227,4356.73165411453
+"CPH 2","awal","u+v","u+v_20","Maluku Utara",1.00016379221667,3409.82148462701
+"CPH 2","awal","u+v","u+v_21","Nusa Tenggara Barat",1.00024245135336,4950.11929921962
+"CPH 2","awal","u+v","u+v_22","Nusa Tenggara Timur",1.00132101622088,3670.7441027549
+"CPH 2","awal","u+v","u+v_23","Papua",1.00018651849807,4073.19987620728
+"CPH 2","awal","u+v","u+v_24","Papua Barat",1.00040795462344,3846.07068930657
+"CPH 2","awal","u+v","u+v_25","Riau",1.00086318746329,4156.3952720518
+"CPH 2","awal","u+v","u+v_26","Sulawesi Barat",1.00006768964477,4350.33464731726
+"CPH 2","awal","u+v","u+v_27","Sulawesi Selatan",1.00031958923688,4914.98790256417
+"CPH 2","awal","u+v","u+v_28","Sulawesi Tengah",1.0005344445677,4677.38465873061
+"CPH 2","awal","u+v","u+v_29","Sulawesi Tenggara",1.00042247751651,4486.94875344107
+"CPH 2","awal","u+v","u+v_30","Sulawesi Utara",1.00108132685312,4024.59281004765
+"CPH 2","awal","u+v","u+v_31","Sumatera Barat",1.00033863353213,4722.87019029369
+"CPH 2","awal","u+v","u+v_32","Sumatera Selatan",1.00047395529781,4174.20264237029
+"CPH 2","awal","u+v","u+v_33","Sumatera Utara",1.00044237129935,4508.92329785047
+"CPH 2","awal","u+v","u+v_34","Yogyakarta",1.00071689978507,3852.66783221708
+"CPH 2","terbakar","alpha/beta/sigma","beta1",NA,1.00021878714269,2427.64291893188
+"CPH 2","terbakar","alpha/beta/sigma","beta2",NA,1.00131571920573,2648.57538454763
+"CPH 2","terbakar","alpha/beta/sigma","beta3",NA,1.0016608540405,2126.42278800714
+"CPH 2","terbakar","alpha/beta/sigma","beta4",NA,1.00011920782923,9843.34644023191
+"CPH 2","terbakar","u","u_1","Aceh",0.999924715984542,20562.3222522281
+"CPH 2","terbakar","u","u_4","Banten",1.0000536300912,17098.9153444571
+"CPH 2","terbakar","u","u_5","Bengkulu",1.00001144851095,23731.7677837383
+"CPH 2","terbakar","u","u_6","DKI Jakarta",1.00007420649558,15435.6707381793
+"CPH 2","terbakar","u","u_7","Gorontalo",1.0002223359549,14569.7397885704
+"CPH 2","terbakar","u","u_8","Jambi",1.00002764283861,15182.296249314
+"CPH 2","terbakar","u","u_9","Jawa Barat",1.00027189178195,15569.5537123832
+"CPH 2","terbakar","u","u_10","Jawa Tengah",0.999927763353583,16836.4334652215
+"CPH 2","terbakar","u","u_11","Jawa Timur",0.999945477959903,16834.3438636139
+"CPH 2","terbakar","u","u_12","Kalimantan Barat",0.999976104468509,17946.1885897939
+"CPH 2","terbakar","u","u_13","Kalimantan Selatan",1.00012151780747,16867.6390928876
+"CPH 2","terbakar","u","u_14","Kalimantan Tengah",1.00008754371985,19316.3722160077
+"CPH 2","terbakar","u","u_15","Kalimantan Timur",1.00002880825311,20645.1414762794
+"CPH 2","terbakar","u","u_16","Kalimantan Utara",1.00005429794236,19232.9137328478
+"CPH 2","terbakar","u","u_18","Lampung",0.999924288588724,26724.0066284623
+"CPH 2","terbakar","u","u_23","Papua",1.0003105285106,15709.0472921555
+"CPH 2","terbakar","u","u_24","Papua Barat",1.0003105285106,15709.0472921555
+"CPH 2","terbakar","u","u_25","Riau",0.999957492513175,19801.1487322874
+"CPH 2","terbakar","u","u_26","Sulawesi Barat",1.00024611898652,7725.165761842
+"CPH 2","terbakar","u","u_27","Sulawesi Selatan",1.00056825677942,8962.08042049718
+"CPH 2","terbakar","u","u_28","Sulawesi Tengah",1.00077568698587,7007.13874314983
+"CPH 2","terbakar","u","u_29","Sulawesi Tenggara",1.00113599832794,7414.23178372622
+"CPH 2","terbakar","u","u_30","Sulawesi Utara",1.00209968584601,2924.30735921242
+"CPH 2","terbakar","u","u_31","Sumatera Barat",1.00001866063869,21761.4576156257
+"CPH 2","terbakar","u","u_32","Sumatera Selatan",0.999994893702495,23005.9278851249
+"CPH 2","terbakar","u","u_33","Sumatera Utara",0.99996698073066,19657.4561092515
+"CPH 2","terbakar","u","u_34","Yogyakarta",1.00044694641506,9386.28319117231
+"CPH 2","terbakar","v","v_1","Aceh",1.00021028596164,7038.2028181742
+"CPH 2","terbakar","v","v_2","Bali",1.00062737335447,3969.23363706354
+"CPH 2","terbakar","v","v_3","Bangka Belitung",1.00015369479398,4049.54917776354
+"CPH 2","terbakar","v","v_4","Banten",0.999991442981597,4446.50522298616
+"CPH 2","terbakar","v","v_5","Bengkulu",0.999975383687381,5881.31794184468
+"CPH 2","terbakar","v","v_6","DKI Jakarta",1.00036390357398,3080.4780029129
+"CPH 2","terbakar","v","v_7","Gorontalo",0.999955302463965,5278.78843316324
+"CPH 2","terbakar","v","v_8","Jambi",1.00033066588119,5172.50368234365
+"CPH 2","terbakar","v","v_9","Jawa Barat",1.00014514599077,3965.93639987134
+"CPH 2","terbakar","v","v_10","Jawa Tengah",1.00027332443498,5343.75107645586
+"CPH 2","terbakar","v","v_11","Jawa Timur",1.00028640725742,4119.79387403014
+"CPH 2","terbakar","v","v_12","Kalimantan Barat",1.00040163030255,5682.15962456645
+"CPH 2","terbakar","v","v_13","Kalimantan Selatan",0.999995038371472,5941.47366114231
+"CPH 2","terbakar","v","v_14","Kalimantan Tengah",0.999963746050841,9795.37390867767
+"CPH 2","terbakar","v","v_15","Kalimantan Timur",1.00048045293487,4494.57050325642
+"CPH 2","terbakar","v","v_16","Kalimantan Utara",1.0000454723811,6208.55972500344
+"CPH 2","terbakar","v","v_17","Kepulauan Riau",1.00006236649646,5506.47689261301
+"CPH 2","terbakar","v","v_18","Lampung",1.00024532551795,5770.92651151069
+"CPH 2","terbakar","v","v_19","Maluku",1.00035800029983,4603.39892306258
+"CPH 2","terbakar","v","v_20","Maluku Utara",1.00063330947691,3846.0497539743
+"CPH 2","terbakar","v","v_21","Nusa Tenggara Barat",1.00027124836151,4801.41388957171
+"CPH 2","terbakar","v","v_22","Nusa Tenggara Timur",1.00045317046133,3808.6005337796
+"CPH 2","terbakar","v","v_23","Papua",1.000227982092,8633.25839468418
+"CPH 2","terbakar","v","v_24","Papua Barat",1.0006663458979,3728.18395277024
+"CPH 2","terbakar","v","v_25","Riau",0.999970129055562,7942.01957943352
+"CPH 2","terbakar","v","v_26","Sulawesi Barat",1.00059795547819,5143.29693514409
+"CPH 2","terbakar","v","v_27","Sulawesi Selatan",0.999952109609216,6132.51984759346
+"CPH 2","terbakar","v","v_28","Sulawesi Tengah",0.999949984008822,4898.60245904822
+"CPH 2","terbakar","v","v_29","Sulawesi Tenggara",1.00002786394384,5724.16176071718
+"CPH 2","terbakar","v","v_30","Sulawesi Utara",1.00018373565945,4105.31427919722
+"CPH 2","terbakar","v","v_31","Sumatera Barat",0.999992910171626,5528.1115370202
+"CPH 2","terbakar","v","v_32","Sumatera Selatan",1.00002235003474,7707.84205591421
+"CPH 2","terbakar","v","v_33","Sumatera Utara",1.00011035128259,5642.57333796109
+"CPH 2","terbakar","v","v_34","Yogyakarta",1.00035947393832,4196.59594662803
+"CPH 2","terbakar","tau_u2","tau_u2",NA,1.00307542859407,695.300091943354
+"CPH 2","terbakar","tau_v2","tau_v2",NA,1.00032882664646,2226.31749302778
+"CPH 2","terbakar","u+v","u+v_1","Aceh",1.00029204921607,5579.22038510583
+"CPH 2","terbakar","u+v","u+v_2","Bali",1.00062737335447,3969.23363706354
+"CPH 2","terbakar","u+v","u+v_3","Bangka Belitung",1.00015369479398,4049.54917776354
+"CPH 2","terbakar","u+v","u+v_4","Banten",1.00000129667833,4452.37734502171
+"CPH 2","terbakar","u+v","u+v_5","Bengkulu",1.00000749571685,5321.26725053982
+"CPH 2","terbakar","u+v","u+v_6","DKI Jakarta",1.00042156768289,2951.33001996046
+"CPH 2","terbakar","u+v","u+v_7","Gorontalo",0.999909418457396,5094.35826992944
+"CPH 2","terbakar","u+v","u+v_8","Jambi",1.0003126695186,4454.1219847581
+"CPH 2","terbakar","u+v","u+v_9","Jawa Barat",1.00015037013023,3813.08966720118
+"CPH 2","terbakar","u+v","u+v_10","Jawa Tengah",1.00024089345014,5065.38059528325
+"CPH 2","terbakar","u+v","u+v_11","Jawa Timur",1.00034863364124,3845.5193469956
+"CPH 2","terbakar","u+v","u+v_12","Kalimantan Barat",1.00035554977144,5115.18880060832
+"CPH 2","terbakar","u+v","u+v_13","Kalimantan Selatan",0.999943217667766,5286.08433552243
+"CPH 2","terbakar","u+v","u+v_14","Kalimantan Tengah",0.999994252941044,9541.10324327428
+"CPH 2","terbakar","u+v","u+v_15","Kalimantan Timur",1.00038304492084,4207.86661798297
+"CPH 2","terbakar","u+v","u+v_16","Kalimantan Utara",1.00016963470921,5068.9494004645
+"CPH 2","terbakar","u+v","u+v_17","Kepulauan Riau",1.00006236649646,5506.47689261301
+"CPH 2","terbakar","u+v","u+v_18","Lampung",1.00034971519029,5036.25362372994
+"CPH 2","terbakar","u+v","u+v_19","Maluku",1.00035800029983,4603.39892306258
+"CPH 2","terbakar","u+v","u+v_20","Maluku Utara",1.00063330947691,3846.0497539743
+"CPH 2","terbakar","u+v","u+v_21","Nusa Tenggara Barat",1.00027124836151,4801.41388957171
+"CPH 2","terbakar","u+v","u+v_22","Nusa Tenggara Timur",1.00045317046133,3808.6005337796
+"CPH 2","terbakar","u+v","u+v_23","Papua",1.00030766890145,8500.18161708586
+"CPH 2","terbakar","u+v","u+v_24","Papua Barat",1.00070611665784,3658.48110342452
+"CPH 2","terbakar","u+v","u+v_25","Riau",0.999978599950765,7640.3648062489
+"CPH 2","terbakar","u+v","u+v_26","Sulawesi Barat",1.00083718455089,4675.92284612446
+"CPH 2","terbakar","u+v","u+v_27","Sulawesi Selatan",0.999948458199561,5610.825949584
+"CPH 2","terbakar","u+v","u+v_28","Sulawesi Tengah",0.999943150379364,4773.83487040745
+"CPH 2","terbakar","u+v","u+v_29","Sulawesi Tenggara",0.999950163637794,4952.15792821597
+"CPH 2","terbakar","u+v","u+v_30","Sulawesi Utara",1.0003759414191,3843.38768646173
+"CPH 2","terbakar","u+v","u+v_31","Sumatera Barat",1.0000148908104,5049.07288384486
+"CPH 2","terbakar","u+v","u+v_32","Sumatera Selatan",1.00002215916623,6899.49918740906
+"CPH 2","terbakar","u+v","u+v_33","Sumatera Utara",1.0000959168075,5163.79354189025
+"CPH 2","terbakar","u+v","u+v_34","Yogyakarta",1.00060081042982,4137.36630680419
+"Weibull AFT","awal","alpha/beta/sigma","alpha",NA,1.00037585755707,658.156619255426
+"Weibull AFT","awal","alpha/beta/sigma","beta1",NA,1.00095387474518,1057.27124974315
+"Weibull AFT","awal","alpha/beta/sigma","beta2",NA,1.00070166536229,2223.44716837691
+"Weibull AFT","awal","alpha/beta/sigma","beta3",NA,1.00088457487016,398.173708604465
+"Weibull AFT","awal","alpha/beta/sigma","beta4",NA,1.00197631333229,507.535006247966
+"Weibull AFT","awal","alpha/beta/sigma","beta5",NA,1.00139257845608,547.201956764237
+"Weibull AFT","awal","alpha/beta/sigma","beta6",NA,1.00017837542702,859.254543989157
+"Weibull AFT","awal","alpha/beta/sigma","beta7",NA,1.00065610135612,1021.59769339587
+"Weibull AFT","awal","alpha/beta/sigma","beta8",NA,1.00064445266103,3621.053548614
+"Weibull AFT","awal","alpha/beta/sigma","beta9",NA,1.0008230991477,2862.27474997766
+"Weibull AFT","awal","alpha/beta/sigma","beta10",NA,1.00011078668763,4495.45020492778
+"Weibull AFT","awal","alpha/beta/sigma","beta11",NA,1.00028617332188,4361.15871548225
+"Weibull AFT","awal","alpha/beta/sigma","beta12",NA,0.999955082304672,3149.85757623054
+"Weibull AFT","awal","alpha/beta/sigma","beta13",NA,1.00001951045656,3868.21870830604
+"Weibull AFT","awal","alpha/beta/sigma","sigma",NA,1.0004673461657,2506.97451249921
+"Weibull AFT","awal","u","u_1","Aceh",1.00120994287891,1052.64764269528
+"Weibull AFT","awal","u","u_4","Banten",1.00098844500553,3891.65127955165
+"Weibull AFT","awal","u","u_5","Bengkulu",1.00085077947466,2632.69329953724
+"Weibull AFT","awal","u","u_6","DKI Jakarta",1.00023823866068,4113.53947666511
+"Weibull AFT","awal","u","u_7","Gorontalo",1.00102840833732,3660.67238106876
+"Weibull AFT","awal","u","u_8","Jambi",1.00107684196047,1650.69198463881
+"Weibull AFT","awal","u","u_9","Jawa Barat",1.00075086134763,4598.18357473797
+"Weibull AFT","awal","u","u_10","Jawa Tengah",1.00115935338685,2421.02616979826
+"Weibull AFT","awal","u","u_11","Jawa Timur",1.00033972951604,5069.04271247039
+"Weibull AFT","awal","u","u_12","Kalimantan Barat",1.00014425709927,15252.5896051758
+"Weibull AFT","awal","u","u_13","Kalimantan Selatan",1.00105426449406,3111.39129171458
+"Weibull AFT","awal","u","u_14","Kalimantan Tengah",0.999922521714799,14971.3457724935
+"Weibull AFT","awal","u","u_15","Kalimantan Timur",0.999926144834543,14497.6080926613
+"Weibull AFT","awal","u","u_16","Kalimantan Utara",1.00029819692158,6241.46616648454
+"Weibull AFT","awal","u","u_18","Lampung",1.00041578716111,3733.48966575881
+"Weibull AFT","awal","u","u_23","Papua",1.00044020843165,3377.95003408279
+"Weibull AFT","awal","u","u_24","Papua Barat",1.00044020843165,3377.95003408279
+"Weibull AFT","awal","u","u_25","Riau",1.00377154467152,420.400777322188
+"Weibull AFT","awal","u","u_26","Sulawesi Barat",1.00013219721792,5022.39648344967
+"Weibull AFT","awal","u","u_27","Sulawesi Selatan",0.999970661050476,8832.14269926137
+"Weibull AFT","awal","u","u_28","Sulawesi Tengah",1.00008939348484,5179.2362597464
+"Weibull AFT","awal","u","u_29","Sulawesi Tenggara",1.00144882826737,1125.69537063421
+"Weibull AFT","awal","u","u_30","Sulawesi Utara",1.00161875385684,694.480319392414
+"Weibull AFT","awal","u","u_31","Sumatera Barat",1.00291433979282,813.479196742731
+"Weibull AFT","awal","u","u_32","Sumatera Selatan",1.00168755116071,1547.16160191459
+"Weibull AFT","awal","u","u_33","Sumatera Utara",1.00070135430844,2928.07028845494
+"Weibull AFT","awal","u","u_34","Yogyakarta",1.00000867567456,3050.69755511532
+"Weibull AFT","awal","v","v_1","Aceh",1.00067475742045,1747.8517815782
+"Weibull AFT","awal","v","v_2","Bali",1.00052824052941,6078.74015052244
+"Weibull AFT","awal","v","v_3","Bangka Belitung",1.00092431183334,2563.13875755572
+"Weibull AFT","awal","v","v_4","Banten",1.00028941358929,5282.61856456789
+"Weibull AFT","awal","v","v_5","Bengkulu",1.00100704697796,3119.76701314401
+"Weibull AFT","awal","v","v_6","DKI Jakarta",1.00122435173713,5206.77624555075
+"Weibull AFT","awal","v","v_7","Gorontalo",1.00018567098124,4936.83508499081
+"Weibull AFT","awal","v","v_8","Jambi",1.00053202689703,2784.07866253755
+"Weibull AFT","awal","v","v_9","Jawa Barat",1.00015756024195,4683.39476382002
+"Weibull AFT","awal","v","v_10","Jawa Tengah",1.00099035445083,4048.12266964233
+"Weibull AFT","awal","v","v_11","Jawa Timur",1.00009922966799,5798.74972092273
+"Weibull AFT","awal","v","v_12","Kalimantan Barat",1.00010645401614,13360.9240077168
+"Weibull AFT","awal","v","v_13","Kalimantan Selatan",1.0005851037315,7321.61261164263
+"Weibull AFT","awal","v","v_14","Kalimantan Tengah",1.00008336203078,14025.5911836025
+"Weibull AFT","awal","v","v_15","Kalimantan Timur",0.999903079765717,11370.8604206991
+"Weibull AFT","awal","v","v_16","Kalimantan Utara",1.00002371968024,9838.1528535504
+"Weibull AFT","awal","v","v_17","Kepulauan Riau",0.999971052605193,3727.91367057496
+"Weibull AFT","awal","v","v_18","Lampung",1.00068966333921,4139.09275590322
+"Weibull AFT","awal","v","v_19","Maluku",1.00008037053574,6243.26901613328
+"Weibull AFT","awal","v","v_20","Maluku Utara",1.00033719348014,6074.62919297913
+"Weibull AFT","awal","v","v_21","Nusa Tenggara Barat",1.00042357898228,4353.50889065992
+"Weibull AFT","awal","v","v_22","Nusa Tenggara Timur",0.999950068171037,5027.79295593758
+"Weibull AFT","awal","v","v_23","Papua",1.00029229800245,6410.16629723495
+"Weibull AFT","awal","v","v_24","Papua Barat",0.999987149470247,7331.8823983217
+"Weibull AFT","awal","v","v_25","Riau",1.00356246667553,597.169729971102
+"Weibull AFT","awal","v","v_26","Sulawesi Barat",1.00016382281079,8317.07367394243
+"Weibull AFT","awal","v","v_27","Sulawesi Selatan",1.00035141462239,9738.37684514393
+"Weibull AFT","awal","v","v_28","Sulawesi Tengah",0.999968381695612,7358.19315033717
+"Weibull AFT","awal","v","v_29","Sulawesi Tenggara",1.00055634224153,3057.98079656039
+"Weibull AFT","awal","v","v_30","Sulawesi Utara",1.00074748599041,1605.21054691826
+"Weibull AFT","awal","v","v_31","Sumatera Barat",1.00189270320787,1269.58366663341
+"Weibull AFT","awal","v","v_32","Sumatera Selatan",1.00097205895573,2226.94330855702
+"Weibull AFT","awal","v","v_33","Sumatera Utara",1.00026662479699,3296.99316293248
+"Weibull AFT","awal","v","v_34","Yogyakarta",1.00032279214981,5589.7294524416
+"Weibull AFT","awal","tau_u2","tau_u2",NA,1.00029637084485,787.255263832899
+"Weibull AFT","awal","tau_v2","tau_v2",NA,1.00330102563125,377.889498987774
+"Weibull AFT","awal","u+v","u+v_1","Aceh",1.00009350337232,4392.72562101311
+"Weibull AFT","awal","u+v","u+v_2","Bali",1.00052824052941,6078.74015052244
+"Weibull AFT","awal","u+v","u+v_3","Bangka Belitung",1.00092431183334,2563.13875755572
+"Weibull AFT","awal","u+v","u+v_4","Banten",1.00114090213529,3528.65389079017
+"Weibull AFT","awal","u+v","u+v_5","Bengkulu",1.00095562180931,4503.48179212376
+"Weibull AFT","awal","u+v","u+v_6","DKI Jakarta",1.00149600517729,3427.96710350499
+"Weibull AFT","awal","u+v","u+v_7","Gorontalo",1.00026223815865,5955.25951817302
+"Weibull AFT","awal","u+v","u+v_8","Jambi",1.0000163392476,3623.24804830727
+"Weibull AFT","awal","u+v","u+v_9","Jawa Barat",1.00001079984571,3791.96676230763
+"Weibull AFT","awal","u+v","u+v_10","Jawa Tengah",1.00044834688264,3689.36736358203
+"Weibull AFT","awal","u+v","u+v_11","Jawa Timur",1.00050130682153,4196.58553693342
+"Weibull AFT","awal","u+v","u+v_12","Kalimantan Barat",1.00007585568822,9887.43235613357
+"Weibull AFT","awal","u+v","u+v_13","Kalimantan Selatan",1.00020088981142,7256.69554023038
+"Weibull AFT","awal","u+v","u+v_14","Kalimantan Tengah",1.00013592552827,11206.914266353
+"Weibull AFT","awal","u+v","u+v_15","Kalimantan Timur",0.999906834688257,9775.72461401358
+"Weibull AFT","awal","u+v","u+v_16","Kalimantan Utara",0.999980675852227,6954.20558391494
+"Weibull AFT","awal","u+v","u+v_17","Kepulauan Riau",0.999971052605193,3727.91367057496
+"Weibull AFT","awal","u+v","u+v_18","Lampung",1.00038003400082,3724.6709640805
+"Weibull AFT","awal","u+v","u+v_19","Maluku",1.00008037053574,6243.26901613328
+"Weibull AFT","awal","u+v","u+v_20","Maluku Utara",1.00033719348014,6074.62919297913
+"Weibull AFT","awal","u+v","u+v_21","Nusa Tenggara Barat",1.00042357898228,4353.50889065992
+"Weibull AFT","awal","u+v","u+v_22","Nusa Tenggara Timur",0.999950068171037,5027.79295593758
+"Weibull AFT","awal","u+v","u+v_23","Papua",1.00007727231332,4357.44468587466
+"Weibull AFT","awal","u+v","u+v_24","Papua Barat",1.0000302298063,4679.75313950951
+"Weibull AFT","awal","u+v","u+v_25","Riau",1.00008284057414,3496.29483531031
+"Weibull AFT","awal","u+v","u+v_26","Sulawesi Barat",0.999954785897845,5539.88023285181
+"Weibull AFT","awal","u+v","u+v_27","Sulawesi Selatan",1.0003454255237,6144.55442000119
+"Weibull AFT","awal","u+v","u+v_28","Sulawesi Tengah",0.999935324349846,5562.28312889022
+"Weibull AFT","awal","u+v","u+v_29","Sulawesi Tenggara",0.999980416528993,5860.3865831817
+"Weibull AFT","awal","u+v","u+v_30","Sulawesi Utara",1.00026852176804,2499.38742217514
+"Weibull AFT","awal","u+v","u+v_31","Sumatera Barat",1.00015672636143,3757.71358543362
+"Weibull AFT","awal","u+v","u+v_32","Sumatera Selatan",1.00013616031742,4276.18010736293
+"Weibull AFT","awal","u+v","u+v_33","Sumatera Utara",1.00016517675764,3139.89671089403
+"Weibull AFT","awal","u+v","u+v_34","Yogyakarta",1.00033568785961,3058.37173317432
+"Weibull AFT","terbakar","alpha/beta/sigma","alpha",NA,1.00133874094567,537.094901594539
+"Weibull AFT","terbakar","alpha/beta/sigma","beta1",NA,1.0008882262111,1124.84184533791
+"Weibull AFT","terbakar","alpha/beta/sigma","beta2",NA,1.00049332492932,2380.8889528054
+"Weibull AFT","terbakar","alpha/beta/sigma","beta3",NA,1.00421579195011,402.843556977987
+"Weibull AFT","terbakar","alpha/beta/sigma","beta4",NA,1.00330106235166,458.917489618613
+"Weibull AFT","terbakar","alpha/beta/sigma","beta5",NA,1.00361716228061,415.189094203237
+"Weibull AFT","terbakar","alpha/beta/sigma","beta6",NA,1.00052212236561,980.413387911045
+"Weibull AFT","terbakar","alpha/beta/sigma","beta7",NA,1.00014007762523,1205.82595483609
+"Weibull AFT","terbakar","alpha/beta/sigma","beta8",NA,1.00077440486539,3500.85529142466
+"Weibull AFT","terbakar","alpha/beta/sigma","beta9",NA,1.00131430781946,2828.02321620332
+"Weibull AFT","terbakar","alpha/beta/sigma","beta10",NA,1.00019664804244,3609.20005044101
+"Weibull AFT","terbakar","alpha/beta/sigma","beta11",NA,1.00018527963129,4191.65635140102
+"Weibull AFT","terbakar","alpha/beta/sigma","beta12",NA,1.00018049777792,2996.43627224951
+"Weibull AFT","terbakar","alpha/beta/sigma","beta13",NA,1.00070865241806,3624.64469457163
+"Weibull AFT","terbakar","alpha/beta/sigma","beta14",NA,1.00060504869516,2050.15774303325
+"Weibull AFT","terbakar","alpha/beta/sigma","sigma",NA,1.00125725954747,2555.81873733498
+"Weibull AFT","terbakar","u","u_1","Aceh",1.00115500097053,1797.75635309105
+"Weibull AFT","terbakar","u","u_4","Banten",1.00054577217403,4697.42114614577
+"Weibull AFT","terbakar","u","u_5","Bengkulu",1.00017596403674,9128.67843416576
+"Weibull AFT","terbakar","u","u_6","DKI Jakarta",1.00007229644816,4609.3100888017
+"Weibull AFT","terbakar","u","u_7","Gorontalo",0.999960147054706,5989.09098534827
+"Weibull AFT","terbakar","u","u_8","Jambi",1.00136917541856,1829.77995448892
+"Weibull AFT","terbakar","u","u_9","Jawa Barat",1.0010466644737,6171.63140135075
+"Weibull AFT","terbakar","u","u_10","Jawa Tengah",1.00024696700685,3882.02941618043
+"Weibull AFT","terbakar","u","u_11","Jawa Timur",1.00015775321625,5709.51083643125
+"Weibull AFT","terbakar","u","u_12","Kalimantan Barat",1.00004532973827,10654.2823363856
+"Weibull AFT","terbakar","u","u_13","Kalimantan Selatan",1.00039478623618,6018.30359388962
+"Weibull AFT","terbakar","u","u_14","Kalimantan Tengah",1.00074986946334,1522.24915053517
+"Weibull AFT","terbakar","u","u_15","Kalimantan Timur",1.00020021888512,6075.29307511958
+"Weibull AFT","terbakar","u","u_16","Kalimantan Utara",1.00107891008955,1867.39018424232
+"Weibull AFT","terbakar","u","u_18","Lampung",1.0009975808067,7804.12615041697
+"Weibull AFT","terbakar","u","u_23","Papua",1.00005368016353,4466.9680314414
+"Weibull AFT","terbakar","u","u_24","Papua Barat",1.00005368016353,4466.9680314414
+"Weibull AFT","terbakar","u","u_25","Riau",1.00334895676685,787.566053714196
+"Weibull AFT","terbakar","u","u_26","Sulawesi Barat",1.00072268041136,5423.58651920599
+"Weibull AFT","terbakar","u","u_27","Sulawesi Selatan",1.00012851061767,9401.30339166977
+"Weibull AFT","terbakar","u","u_28","Sulawesi Tengah",1.00001379608315,6388.3635311432
+"Weibull AFT","terbakar","u","u_29","Sulawesi Tenggara",1.00159641002343,1608.97587769977
+"Weibull AFT","terbakar","u","u_30","Sulawesi Utara",1.00216185185792,891.820716772743
+"Weibull AFT","terbakar","u","u_31","Sumatera Barat",1.00063859009762,1748.92802140089
+"Weibull AFT","terbakar","u","u_32","Sumatera Selatan",1.00004023877435,5345.14393244139
+"Weibull AFT","terbakar","u","u_33","Sumatera Utara",1.00004891885892,5970.1340310721
+"Weibull AFT","terbakar","u","u_34","Yogyakarta",1.00040696694465,4465.49414102531
+"Weibull AFT","terbakar","v","v_1","Aceh",1.00069460657109,2491.4025219708
+"Weibull AFT","terbakar","v","v_2","Bali",0.999982996350483,5574.30642813565
+"Weibull AFT","terbakar","v","v_3","Bangka Belitung",1.00123824249847,2219.11756845034
+"Weibull AFT","terbakar","v","v_4","Banten",1.00035526388463,6425.419954537
+"Weibull AFT","terbakar","v","v_5","Bengkulu",1.00046169036949,5200.90122698824
+"Weibull AFT","terbakar","v","v_6","DKI Jakarta",0.999942950314589,5448.0499457054
+"Weibull AFT","terbakar","v","v_7","Gorontalo",1.00089795687611,5545.10663925454
+"Weibull AFT","terbakar","v","v_8","Jambi",1.0007088259425,3530.68852524013
+"Weibull AFT","terbakar","v","v_9","Jawa Barat",1.00112254725804,5699.53920518355
+"Weibull AFT","terbakar","v","v_10","Jawa Tengah",1.00010999407566,3572.84929298131
+"Weibull AFT","terbakar","v","v_11","Jawa Timur",0.999915075217164,6104.48325854155
+"Weibull AFT","terbakar","v","v_12","Kalimantan Barat",0.999984564638517,13722.7867807981
+"Weibull AFT","terbakar","v","v_13","Kalimantan Selatan",1.00006069592488,6859.24108059415
+"Weibull AFT","terbakar","v","v_14","Kalimantan Tengah",1.00067381067085,2774.93101479465
+"Weibull AFT","terbakar","v","v_15","Kalimantan Timur",1.00002374214388,6467.4307655425
+"Weibull AFT","terbakar","v","v_16","Kalimantan Utara",1.00012516071958,3435.42076049843
+"Weibull AFT","terbakar","v","v_17","Kepulauan Riau",1.0001498037231,3662.6769090129
+"Weibull AFT","terbakar","v","v_18","Lampung",1.00032257377564,5371.16005077917
+"Weibull AFT","terbakar","v","v_19","Maluku",0.999991489811422,4776.35266683096
+"Weibull AFT","terbakar","v","v_20","Maluku Utara",0.999973174330281,5346.56719380647
+"Weibull AFT","terbakar","v","v_21","Nusa Tenggara Barat",1.00039216579437,4290.65297939372
+"Weibull AFT","terbakar","v","v_22","Nusa Tenggara Timur",1.00019943650106,5098.72498992671
+"Weibull AFT","terbakar","v","v_23","Papua",1.00014217838512,8146.64763155443
+"Weibull AFT","terbakar","v","v_24","Papua Barat",1.00012616485381,8192.19221013575
+"Weibull AFT","terbakar","v","v_25","Riau",1.00181811936117,1433.37035684557
+"Weibull AFT","terbakar","v","v_26","Sulawesi Barat",1.0001241617678,8112.95805601785
+"Weibull AFT","terbakar","v","v_27","Sulawesi Selatan",1.00027053588583,8962.1594762973
+"Weibull AFT","terbakar","v","v_28","Sulawesi Tengah",0.999990715545902,7889.1947307626
+"Weibull AFT","terbakar","v","v_29","Sulawesi Tenggara",1.00047318722339,3276.73701711225
+"Weibull AFT","terbakar","v","v_30","Sulawesi Utara",1.0011925722077,1971.51477341871
+"Weibull AFT","terbakar","v","v_31","Sumatera Barat",1.00003532936048,2003.24782089823
+"Weibull AFT","terbakar","v","v_32","Sumatera Selatan",1.00033827650648,4843.41931889686
+"Weibull AFT","terbakar","v","v_33","Sumatera Utara",0.999964947186817,3826.29820678029
+"Weibull AFT","terbakar","v","v_34","Yogyakarta",0.999909844695531,5799.30439835317
+"Weibull AFT","terbakar","tau_u2","tau_u2",NA,1.00527912913474,754.29632952377
+"Weibull AFT","terbakar","tau_v2","tau_v2",NA,1.00242262300329,538.000659684223
+"Weibull AFT","terbakar","u+v","u+v_1","Aceh",0.999981769181442,4093.56746536187
+"Weibull AFT","terbakar","u+v","u+v_2","Bali",0.999982996350483,5574.30642813565
+"Weibull AFT","terbakar","u+v","u+v_3","Bangka Belitung",1.00123824249847,2219.11756845034
+"Weibull AFT","terbakar","u+v","u+v_4","Banten",1.00079261119368,4428.01134238515
+"Weibull AFT","terbakar","u+v","u+v_5","Bengkulu",1.0009511393328,4043.66963570292
+"Weibull AFT","terbakar","u+v","u+v_6","DKI Jakarta",0.999956299480966,4123.67144529951
+"Weibull AFT","terbakar","u+v","u+v_7","Gorontalo",1.00064195643192,5340.27511229854
+"Weibull AFT","terbakar","u+v","u+v_8","Jambi",0.999963657010853,3749.67441482714
+"Weibull AFT","terbakar","u+v","u+v_9","Jawa Barat",1.00026780060027,4718.56718154281
+"Weibull AFT","terbakar","u+v","u+v_10","Jawa Tengah",1.00007309119491,3795.05170145413
+"Weibull AFT","terbakar","u+v","u+v_11","Jawa Timur",1.00005954131911,4437.29033990704
+"Weibull AFT","terbakar","u+v","u+v_12","Kalimantan Barat",1.00016685447377,9672.55841754289
+"Weibull AFT","terbakar","u+v","u+v_13","Kalimantan Selatan",0.999957172744197,5333.52717976318
+"Weibull AFT","terbakar","u+v","u+v_14","Kalimantan Tengah",1.00027311423814,3229.86345412879
+"Weibull AFT","terbakar","u+v","u+v_15","Kalimantan Timur",0.999991234924389,6509.54612295028
+"Weibull AFT","terbakar","u+v","u+v_16","Kalimantan Utara",1.00041212539082,4231.48975639791
+"Weibull AFT","terbakar","u+v","u+v_17","Kepulauan Riau",1.0001498037231,3662.6769090129
+"Weibull AFT","terbakar","u+v","u+v_18","Lampung",0.999932793081493,4079.49095838955
+"Weibull AFT","terbakar","u+v","u+v_19","Maluku",0.999991489811422,4776.35266683096
+"Weibull AFT","terbakar","u+v","u+v_20","Maluku Utara",0.999973174330281,5346.56719380647
+"Weibull AFT","terbakar","u+v","u+v_21","Nusa Tenggara Barat",1.00039216579437,4290.65297939372
+"Weibull AFT","terbakar","u+v","u+v_22","Nusa Tenggara Timur",1.00019943650106,5098.72498992671
+"Weibull AFT","terbakar","u+v","u+v_23","Papua",0.999997227231915,5938.19423191403
+"Weibull AFT","terbakar","u+v","u+v_24","Papua Barat",0.99999524673831,5801.796689468
+"Weibull AFT","terbakar","u+v","u+v_25","Riau",1.00061399444397,2860.63100834943
+"Weibull AFT","terbakar","u+v","u+v_26","Sulawesi Barat",1.00082435186484,5859.47501877071
+"Weibull AFT","terbakar","u+v","u+v_27","Sulawesi Selatan",1.00044216187814,6638.19881111103
+"Weibull AFT","terbakar","u+v","u+v_28","Sulawesi Tengah",1.00007422105245,5695.97956267422
+"Weibull AFT","terbakar","u+v","u+v_29","Sulawesi Tenggara",1.00039850770415,6270.99647466664
+"Weibull AFT","terbakar","u+v","u+v_30","Sulawesi Utara",1.00009648525433,2745.66690684358
+"Weibull AFT","terbakar","u+v","u+v_31","Sumatera Barat",1.00011942767,3763.74065817749
+"Weibull AFT","terbakar","u+v","u+v_32","Sumatera Selatan",1.00049685901317,2969.35297783884
+"Weibull AFT","terbakar","u+v","u+v_33","Sumatera Utara",1.00004294223143,3404.07182353497
+"Weibull AFT","terbakar","u+v","u+v_34","Yogyakarta",1.00020063243623,3852.00189003762
+"Exponential AFT","awal","alpha/beta/sigma","alpha",NA,1.00389451530475,530.444424781149
+"Exponential AFT","awal","alpha/beta/sigma","beta1",NA,1.00068944922704,1266.97279565414
+"Exponential AFT","awal","alpha/beta/sigma","beta2",NA,1.00014301861189,2755.57300226865
+"Exponential AFT","awal","alpha/beta/sigma","beta3",NA,1.00539450637701,547.744880124355
+"Exponential AFT","awal","alpha/beta/sigma","beta4",NA,1.00492526854241,658.901652518931
+"Exponential AFT","awal","alpha/beta/sigma","beta5",NA,1.00432006122775,601.716600387627
+"Exponential AFT","awal","alpha/beta/sigma","beta6",NA,1.00001005817858,1469.5737422551
+"Exponential AFT","awal","alpha/beta/sigma","beta7",NA,1.00035012349483,1494.86042842096
+"Exponential AFT","awal","alpha/beta/sigma","beta8",NA,1.00176840218903,3555.86642917106
+"Exponential AFT","awal","alpha/beta/sigma","beta9",NA,1.00030332119184,3601.71700974549
+"Exponential AFT","awal","alpha/beta/sigma","beta10",NA,1.00009310418093,2479.68577565635
+"Exponential AFT","awal","alpha/beta/sigma","beta11",NA,1.00007822459388,3769.32766265912
+"Exponential AFT","awal","alpha/beta/sigma","beta12",NA,0.999925573783235,3367.6932882801
+"Exponential AFT","awal","alpha/beta/sigma","beta13",NA,0.999924604458285,2763.15812418398
+"Exponential AFT","awal","u","u_1","Aceh",1.00167838947783,1141.62130596192
+"Exponential AFT","awal","u","u_4","Banten",1.002827005345,2027.71962665996
+"Exponential AFT","awal","u","u_5","Bengkulu",1.00058132705026,4149.58385167949
+"Exponential AFT","awal","u","u_6","DKI Jakarta",1.00347375838606,1917.66041406601
+"Exponential AFT","awal","u","u_7","Gorontalo",1.00039342370926,3066.03239266093
+"Exponential AFT","awal","u","u_8","Jambi",1.00132151612184,1271.40960248016
+"Exponential AFT","awal","u","u_9","Jawa Barat",1.00057780017562,2756.97930714372
+"Exponential AFT","awal","u","u_10","Jawa Tengah",1.00088973326041,1802.52437616376
+"Exponential AFT","awal","u","u_11","Jawa Timur",1.00005511144855,2172.55429204545
+"Exponential AFT","awal","u","u_12","Kalimantan Barat",1.00019623646995,6579.43362275297
+"Exponential AFT","awal","u","u_13","Kalimantan Selatan",1.00022052779424,2802.0926747178
+"Exponential AFT","awal","u","u_14","Kalimantan Tengah",1.00010965080544,4325.01920541911
+"Exponential AFT","awal","u","u_15","Kalimantan Timur",1.00034602942229,4638.11775097107
+"Exponential AFT","awal","u","u_16","Kalimantan Utara",1.00045998469341,3251.89594087069
+"Exponential AFT","awal","u","u_18","Lampung",1.00098700278556,4588.00933115373
+"Exponential AFT","awal","u","u_23","Papua",1.00108469666121,2673.44400631148
+"Exponential AFT","awal","u","u_24","Papua Barat",1.00108469666121,2673.44400631148
+"Exponential AFT","awal","u","u_25","Riau",1.00474074808779,637.160700860179
+"Exponential AFT","awal","u","u_26","Sulawesi Barat",1.00048346102552,2227.46226538002
+"Exponential AFT","awal","u","u_27","Sulawesi Selatan",1.00015625371997,3408.91311579713
+"Exponential AFT","awal","u","u_28","Sulawesi Tengah",1.00132876995413,1547.73366486516
+"Exponential AFT","awal","u","u_29","Sulawesi Tenggara",1.00620841211736,873.746562016374
+"Exponential AFT","awal","u","u_30","Sulawesi Utara",1.00677376254093,561.040258664996
+"Exponential AFT","awal","u","u_31","Sumatera Barat",1.00318682260258,735.418147955681
+"Exponential AFT","awal","u","u_32","Sumatera Selatan",1.00271030760045,1372.18049090709
+"Exponential AFT","awal","u","u_33","Sumatera Utara",1.00071756825027,3339.48410285847
+"Exponential AFT","awal","u","u_34","Yogyakarta",1.00442082455242,2109.82181609631
+"Exponential AFT","awal","v","v_1","Aceh",1.00334434823761,1595.06799076644
+"Exponential AFT","awal","v","v_2","Bali",1.00025636612558,4107.04724116797
+"Exponential AFT","awal","v","v_3","Bangka Belitung",1.00144258775372,3340.35046308909
+"Exponential AFT","awal","v","v_4","Banten",1.00077577320019,4560.59081820731
+"Exponential AFT","awal","v","v_5","Bengkulu",1.00244991383161,4162.9702825627
+"Exponential AFT","awal","v","v_6","DKI Jakarta",1.00053236741797,4326.6422610357
+"Exponential AFT","awal","v","v_7","Gorontalo",1.00028599758746,2963.69200915283
+"Exponential AFT","awal","v","v_8","Jambi",1.00108619696015,3585.28767398683
+"Exponential AFT","awal","v","v_9","Jawa Barat",0.999942747736798,3991.71054955537
+"Exponential AFT","awal","v","v_10","Jawa Tengah",1.00344449553943,4135.95906067585
+"Exponential AFT","awal","v","v_11","Jawa Timur",1.00072789490294,3997.03507356747
+"Exponential AFT","awal","v","v_12","Kalimantan Barat",0.999968060898085,7375.03150506962
+"Exponential AFT","awal","v","v_13","Kalimantan Selatan",1.00124016904224,4335.32320003353
+"Exponential AFT","awal","v","v_14","Kalimantan Tengah",1.00007247315651,8602.54281371939
+"Exponential AFT","awal","v","v_15","Kalimantan Timur",1.0000926908544,6305.26191718221
+"Exponential AFT","awal","v","v_16","Kalimantan Utara",0.999970080493835,6499.13226487418
+"Exponential AFT","awal","v","v_17","Kepulauan Riau",1.00017150028301,3795.31580863716
+"Exponential AFT","awal","v","v_18","Lampung",1.00045102983679,5439.83514975962
+"Exponential AFT","awal","v","v_19","Maluku",1.00020762730711,5225.75434008686
+"Exponential AFT","awal","v","v_20","Maluku Utara",1.0004362649169,5353.23145874921
+"Exponential AFT","awal","v","v_21","Nusa Tenggara Barat",1.00003168689964,4429.31861952722
+"Exponential AFT","awal","v","v_22","Nusa Tenggara Timur",1.0003326806709,5109.16160678924
+"Exponential AFT","awal","v","v_23","Papua",1.00023545880226,6532.9651649864
+"Exponential AFT","awal","v","v_24","Papua Barat",1.00039543214213,6672.94899902584
+"Exponential AFT","awal","v","v_25","Riau",1.01042814321441,595.554495827136
+"Exponential AFT","awal","v","v_26","Sulawesi Barat",1.00126702954486,5873.56652395333
+"Exponential AFT","awal","v","v_27","Sulawesi Selatan",1.00021731330356,4119.21088398846
+"Exponential AFT","awal","v","v_28","Sulawesi Tengah",0.999988743758971,5172.63936366842
+"Exponential AFT","awal","v","v_29","Sulawesi Tenggara",1.00273613827073,1971.98285174321
+"Exponential AFT","awal","v","v_30","Sulawesi Utara",1.00442101448065,872.718931665681
+"Exponential AFT","awal","v","v_31","Sumatera Barat",1.00718562416928,727.368498760653
+"Exponential AFT","awal","v","v_32","Sumatera Selatan",1.00314373651529,1485.15659260554
+"Exponential AFT","awal","v","v_33","Sumatera Utara",1.0008997278903,3816.70288684197
+"Exponential AFT","awal","v","v_34","Yogyakarta",1.00001180679602,4888.72302902538
+"Exponential AFT","awal","tau_u2","tau_u2",NA,1.00417862408108,606.548370488514
+"Exponential AFT","awal","tau_v2","tau_v2",NA,1.01069947986978,351.468824849462
+"Exponential AFT","awal","u+v","u+v_1","Aceh",1.00011856435863,2337.98646582743
+"Exponential AFT","awal","u+v","u+v_2","Bali",1.00025636612558,4107.04724116797
+"Exponential AFT","awal","u+v","u+v_3","Bangka Belitung",1.00144258775372,3340.35046308909
+"Exponential AFT","awal","u+v","u+v_4","Banten",1.00153671915285,1834.02202923964
+"Exponential AFT","awal","u+v","u+v_5","Bengkulu",1.00142709297065,3097.26285671246
+"Exponential AFT","awal","u+v","u+v_6","DKI Jakarta",1.00324898258211,2154.98309559649
+"Exponential AFT","awal","u+v","u+v_7","Gorontalo",1.00023956611741,2390.78078707996
+"Exponential AFT","awal","u+v","u+v_8","Jambi",1.00038657138,2696.43276845615
+"Exponential AFT","awal","u+v","u+v_9","Jawa Barat",1.00005255903622,2399.20756353926
+"Exponential AFT","awal","u+v","u+v_10","Jawa Tengah",1.00266264027775,2309.15126745607
+"Exponential AFT","awal","u+v","u+v_11","Jawa Timur",0.999983317730106,1992.82588331681
+"Exponential AFT","awal","u+v","u+v_12","Kalimantan Barat",1.00017984281052,4861.58663321513
+"Exponential AFT","awal","u+v","u+v_13","Kalimantan Selatan",1.00036722704802,3342.48422868624
+"Exponential AFT","awal","u+v","u+v_14","Kalimantan Tengah",0.999949852328765,4098.18568313164
+"Exponential AFT","awal","u+v","u+v_15","Kalimantan Timur",1.00010521236292,4147.93036460913
+"Exponential AFT","awal","u+v","u+v_16","Kalimantan Utara",1.00018352194689,3658.36151735073
+"Exponential AFT","awal","u+v","u+v_17","Kepulauan Riau",1.00017150028301,3795.31580863716
+"Exponential AFT","awal","u+v","u+v_18","Lampung",1.00147013920915,3535.21254864591
+"Exponential AFT","awal","u+v","u+v_19","Maluku",1.00020762730711,5225.75434008686
+"Exponential AFT","awal","u+v","u+v_20","Maluku Utara",1.0004362649169,5353.2314587492
+"Exponential AFT","awal","u+v","u+v_21","Nusa Tenggara Barat",1.00003168689964,4429.31861952722
+"Exponential AFT","awal","u+v","u+v_22","Nusa Tenggara Timur",1.0003326806709,5109.16160678924
+"Exponential AFT","awal","u+v","u+v_23","Papua",1.00038378061345,3225.05314247015
+"Exponential AFT","awal","u+v","u+v_24","Papua Barat",1.00068959337575,3036.21109468607
+"Exponential AFT","awal","u+v","u+v_25","Riau",1.00489194585833,767.799739011099
+"Exponential AFT","awal","u+v","u+v_26","Sulawesi Barat",1.00019326779559,2913.30463879942
+"Exponential AFT","awal","u+v","u+v_27","Sulawesi Selatan",1.00019458735852,3216.36817406528
+"Exponential AFT","awal","u+v","u+v_28","Sulawesi Tengah",1.00019879885036,2726.33482823751
+"Exponential AFT","awal","u+v","u+v_29","Sulawesi Tenggara",1.00071532745449,1275.44433490197
+"Exponential AFT","awal","u+v","u+v_30","Sulawesi Utara",1.00173287538194,676.020524924406
+"Exponential AFT","awal","u+v","u+v_31","Sumatera Barat",1.00314070113492,841.16552867286
+"Exponential AFT","awal","u+v","u+v_32","Sumatera Selatan",1.00028557003717,2308.5321371189
+"Exponential AFT","awal","u+v","u+v_33","Sumatera Utara",1.00001508311589,3228.20862108482
+"Exponential AFT","awal","u+v","u+v_34","Yogyakarta",1.00304618232611,2273.91457780529
+"Exponential AFT","terbakar","alpha/beta/sigma","alpha",NA,1.00104541896033,491.88427029293
+"Exponential AFT","terbakar","alpha/beta/sigma","beta1",NA,1.00143964680136,1374.11952698391
+"Exponential AFT","terbakar","alpha/beta/sigma","beta2",NA,1.00018936365363,2763.92159470174
+"Exponential AFT","terbakar","alpha/beta/sigma","beta3",NA,1.00058440301879,493.501518553799
+"Exponential AFT","terbakar","alpha/beta/sigma","beta4",NA,1.00106296734187,596.465865308015
+"Exponential AFT","terbakar","alpha/beta/sigma","beta5",NA,1.00085853368413,613.609960820169
+"Exponential AFT","terbakar","alpha/beta/sigma","beta6",NA,1.00133800585094,1474.42405630849
+"Exponential AFT","terbakar","alpha/beta/sigma","beta7",NA,1.00218590963556,1580.63853707753
+"Exponential AFT","terbakar","alpha/beta/sigma","beta8",NA,1.00018057231235,3616.37603434687
+"Exponential AFT","terbakar","alpha/beta/sigma","beta9",NA,1.00037792422684,3447.55637649599
+"Exponential AFT","terbakar","alpha/beta/sigma","beta10",NA,1.00098818301133,2074.92539423447
+"Exponential AFT","terbakar","alpha/beta/sigma","beta11",NA,1.00067405656636,3395.8203166655
+"Exponential AFT","terbakar","alpha/beta/sigma","beta12",NA,1.00041090964176,3206.13760685189
+"Exponential AFT","terbakar","alpha/beta/sigma","beta13",NA,1.00020284695474,2622.65373130328
+"Exponential AFT","terbakar","alpha/beta/sigma","beta14",NA,1.00033166954692,2115.64254419192
+"Exponential AFT","terbakar","u","u_1","Aceh",1.00056855211694,2099.8769595317
+"Exponential AFT","terbakar","u","u_4","Banten",1.00024050372382,4089.87805532249
+"Exponential AFT","terbakar","u","u_5","Bengkulu",1.0001570494472,4467.39429441732
+"Exponential AFT","terbakar","u","u_6","DKI Jakarta",1.00059252407421,3482.15978804686
+"Exponential AFT","terbakar","u","u_7","Gorontalo",1.00037031064228,4160.37784131131
+"Exponential AFT","terbakar","u","u_8","Jambi",1.00039923012416,1773.60599287352
+"Exponential AFT","terbakar","u","u_9","Jawa Barat",0.999978638378519,3072.68823660612
+"Exponential AFT","terbakar","u","u_10","Jawa Tengah",1.00066435077283,3388.34179349979
+"Exponential AFT","terbakar","u","u_11","Jawa Timur",1.00022723252542,3026.74994835968
+"Exponential AFT","terbakar","u","u_12","Kalimantan Barat",1.00035859635468,6372.2492692731
+"Exponential AFT","terbakar","u","u_13","Kalimantan Selatan",0.999912685963713,4874.8624902216
+"Exponential AFT","terbakar","u","u_14","Kalimantan Tengah",1.0024280948193,1427.44722031107
+"Exponential AFT","terbakar","u","u_15","Kalimantan Timur",1.00098195357618,3448.61786158376
+"Exponential AFT","terbakar","u","u_16","Kalimantan Utara",1.00102350242567,2009.84927692212
+"Exponential AFT","terbakar","u","u_18","Lampung",1.00020855792962,5693.3988442449
+"Exponential AFT","terbakar","u","u_23","Papua",1.00109840696488,4071.10367845879
+"Exponential AFT","terbakar","u","u_24","Papua Barat",1.00109840696488,4071.10367845879
+"Exponential AFT","terbakar","u","u_25","Riau",1.00068932842839,1068.80466885874
+"Exponential AFT","terbakar","u","u_26","Sulawesi Barat",0.999991878597024,3360.96043849509
+"Exponential AFT","terbakar","u","u_27","Sulawesi Selatan",1.00005086036974,5088.10851332384
+"Exponential AFT","terbakar","u","u_28","Sulawesi Tengah",1.00133268843925,1947.41776395118
+"Exponential AFT","terbakar","u","u_29","Sulawesi Tenggara",1.00162899361636,863.179801619448
+"Exponential AFT","terbakar","u","u_30","Sulawesi Utara",1.00234680152973,666.3858228426
+"Exponential AFT","terbakar","u","u_31","Sumatera Barat",1.00060715591335,1080.36296083304
+"Exponential AFT","terbakar","u","u_32","Sumatera Selatan",1.00036604109543,2767.35737637364
+"Exponential AFT","terbakar","u","u_33","Sumatera Utara",1.00035364347994,4711.58262248886
+"Exponential AFT","terbakar","u","u_34","Yogyakarta",1.00061658169404,3122.01571388784
+"Exponential AFT","terbakar","v","v_1","Aceh",1.00332939475227,2250.97334940339
+"Exponential AFT","terbakar","v","v_2","Bali",1.00136311024523,2741.51704642305
+"Exponential AFT","terbakar","v","v_3","Bangka Belitung",1.00190709712527,2177.0652479223
+"Exponential AFT","terbakar","v","v_4","Banten",1.00003131022706,3886.33718480781
+"Exponential AFT","terbakar","v","v_5","Bengkulu",1.00001860278312,4193.21994841058
+"Exponential AFT","terbakar","v","v_6","DKI Jakarta",0.999986264274745,3265.82906836842
+"Exponential AFT","terbakar","v","v_7","Gorontalo",1.00105435705836,2157.69083969048
+"Exponential AFT","terbakar","v","v_8","Jambi",1.00114216479686,1945.42896155498
+"Exponential AFT","terbakar","v","v_9","Jawa Barat",1.00066338021657,2896.67235394296
+"Exponential AFT","terbakar","v","v_10","Jawa Tengah",1.00121160319788,2675.94145588033
+"Exponential AFT","terbakar","v","v_11","Jawa Timur",1.00213942656147,3228.14920419284
+"Exponential AFT","terbakar","v","v_12","Kalimantan Barat",0.999974516674614,6715.79441108597
+"Exponential AFT","terbakar","v","v_13","Kalimantan Selatan",1.00038493069758,4634.21326507336
+"Exponential AFT","terbakar","v","v_14","Kalimantan Tengah",1.00140652713102,1711.525890038
+"Exponential AFT","terbakar","v","v_15","Kalimantan Timur",1.00113344462767,4002.69103039291
+"Exponential AFT","terbakar","v","v_16","Kalimantan Utara",1.0003696094424,3548.8569074887
+"Exponential AFT","terbakar","v","v_17","Kepulauan Riau",1.00060783289081,2406.41899170278
+"Exponential AFT","terbakar","v","v_18","Lampung",1.00019653897046,3653.86741059135
+"Exponential AFT","terbakar","v","v_19","Maluku",1.00014933685785,4178.95909975518
+"Exponential AFT","terbakar","v","v_20","Maluku Utara",1.00050548148839,3933.02730992556
+"Exponential AFT","terbakar","v","v_21","Nusa Tenggara Barat",1.00041493253791,3501.58237031336
+"Exponential AFT","terbakar","v","v_22","Nusa Tenggara Timur",1.00067778517539,2696.09398340168
+"Exponential AFT","terbakar","v","v_23","Papua",1.00048723961391,5547.58842599552
+"Exponential AFT","terbakar","v","v_24","Papua Barat",1.00096245589968,5024.01264375816
+"Exponential AFT","terbakar","v","v_25","Riau",1.00707357382869,1395.53034404823
+"Exponential AFT","terbakar","v","v_26","Sulawesi Barat",1.00010828887359,3824.61270132585
+"Exponential AFT","terbakar","v","v_27","Sulawesi Selatan",1.00055698789661,3759.61649377789
+"Exponential AFT","terbakar","v","v_28","Sulawesi Tengah",1.00003487052035,3550.69590953149
+"Exponential AFT","terbakar","v","v_29","Sulawesi Tenggara",1.00360641047592,1447.98563176574
+"Exponential AFT","terbakar","v","v_30","Sulawesi Utara",1.0033217414936,855.896842418489
+"Exponential AFT","terbakar","v","v_31","Sumatera Barat",1.00703745795799,600.82374609284
+"Exponential AFT","terbakar","v","v_32","Sumatera Selatan",1.00188847270616,3246.24253608762
+"Exponential AFT","terbakar","v","v_33","Sumatera Utara",1.00007167522236,4571.43686763834
+"Exponential AFT","terbakar","v","v_34","Yogyakarta",1.00028323001792,3662.67317995627
+"Exponential AFT","terbakar","tau_u2","tau_u2",NA,1.00248002807608,716.353673936007
+"Exponential AFT","terbakar","tau_v2","tau_v2",NA,1.012294918643,424.667191426994
+"Exponential AFT","terbakar","u+v","u+v_1","Aceh",1.00117924617262,2332.95113920285
+"Exponential AFT","terbakar","u+v","u+v_2","Bali",1.00136311024523,2741.51704642305
+"Exponential AFT","terbakar","u+v","u+v_3","Bangka Belitung",1.00190709712527,2177.0652479223
+"Exponential AFT","terbakar","u+v","u+v_4","Banten",1.00015348151809,3007.86651024746
+"Exponential AFT","terbakar","u+v","u+v_5","Bengkulu",1.00008030095689,3363.67631655046
+"Exponential AFT","terbakar","u+v","u+v_6","DKI Jakarta",1.00053618642032,2720.56774515072
+"Exponential AFT","terbakar","u+v","u+v_7","Gorontalo",1.00066039170411,2564.44174220512
+"Exponential AFT","terbakar","u+v","u+v_8","Jambi",1.0007623376996,1944.83905794453
+"Exponential AFT","terbakar","u+v","u+v_9","Jawa Barat",1.00043041685392,2269.43747560186
+"Exponential AFT","terbakar","u+v","u+v_10","Jawa Tengah",1.00088291060935,2487.17099873357
+"Exponential AFT","terbakar","u+v","u+v_11","Jawa Timur",1.0016401012369,2764.96541213099
+"Exponential AFT","terbakar","u+v","u+v_12","Kalimantan Barat",1.00021763738001,4569.51509326503
+"Exponential AFT","terbakar","u+v","u+v_13","Kalimantan Selatan",1.00022226489076,3310.7845488692
+"Exponential AFT","terbakar","u+v","u+v_14","Kalimantan Tengah",1.00045188517198,2073.26308159624
+"Exponential AFT","terbakar","u+v","u+v_15","Kalimantan Timur",1.00020859204548,3474.71948898763
+"Exponential AFT","terbakar","u+v","u+v_16","Kalimantan Utara",1.0001528914194,2521.0610102749
+"Exponential AFT","terbakar","u+v","u+v_17","Kepulauan Riau",1.00060783289081,2406.41899170279
+"Exponential AFT","terbakar","u+v","u+v_18","Lampung",1.00014285703673,3599.44289557562
+"Exponential AFT","terbakar","u+v","u+v_19","Maluku",1.00014933685785,4178.95909975518
+"Exponential AFT","terbakar","u+v","u+v_20","Maluku Utara",1.00050548148839,3933.02730992556
+"Exponential AFT","terbakar","u+v","u+v_21","Nusa Tenggara Barat",1.00041493253791,3501.58237031336
+"Exponential AFT","terbakar","u+v","u+v_22","Nusa Tenggara Timur",1.00067778517539,2696.09398340168
+"Exponential AFT","terbakar","u+v","u+v_23","Papua",1.00125259351075,3979.30422418397
+"Exponential AFT","terbakar","u+v","u+v_24","Papua Barat",1.00194322795076,3756.4021591817
+"Exponential AFT","terbakar","u+v","u+v_25","Riau",1.00350541415001,1256.23889500698
+"Exponential AFT","terbakar","u+v","u+v_26","Sulawesi Barat",1.00011549354835,3112.22650994457
+"Exponential AFT","terbakar","u+v","u+v_27","Sulawesi Selatan",1.00075930748195,3196.35515975319
+"Exponential AFT","terbakar","u+v","u+v_28","Sulawesi Tengah",1.00086621595841,2869.86091040395
+"Exponential AFT","terbakar","u+v","u+v_29","Sulawesi Tenggara",1.00031151200437,1352.01174585115
+"Exponential AFT","terbakar","u+v","u+v_30","Sulawesi Utara",1.00038820384445,784.225075071628
+"Exponential AFT","terbakar","u+v","u+v_31","Sumatera Barat",1.00436916044944,782.941330202084
+"Exponential AFT","terbakar","u+v","u+v_32","Sumatera Selatan",1.00055011693207,2794.00807336666
+"Exponential AFT","terbakar","u+v","u+v_33","Sumatera Utara",1.00017544960732,3478.52230387178
+"Exponential AFT","terbakar","u+v","u+v_34","Yogyakarta",1.00099446325866,2517.99704402602
