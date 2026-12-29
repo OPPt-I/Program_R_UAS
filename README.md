@@ -1,17 +1,17 @@
-# Program R UAS Mathematical Modelling - Group D
+#  Program R UAS - Pemodelan Matematis - Group D
 
-Program ini dibuat untuk tugas UAS Mathematical Modelling, Universitas Katolik Parahyangan, 2026/2027.
+Program ini dibuat untuk tugas UAS Pemodelan Matematis, Universitas Katolik Parahyangan, 2026/2027.
 
-Kami melanjutkan skripsi N. F. Enrico (2026) tentang model survival spasial deforestasi di Indonesia. Yang kami tambahkan hanya satu variabel, yaitu luas kebakaran hutan dan lahan. Modelnya tetap sama seperti di skripsi, lalu nilai DIC sebelum dan sesudah ditambah variabel ini dibandingkan.
+Kami melakukan review pada skripsi N. F. Enrico (2026) tentang model survival spasial deforestasi di Indonesia. Kami melakukan penambahan satu variabel baru pada setiap model, yaitu luas kebakaran hutan dan lahan. Modelnya tetap sama seperti di skripsi, lalu nilai DIC sebelum dan sesudah ditambah variabel ini dibandingkan.
 
 Kode programnya ada di [Program_R_UAS_Revisi.R](Program_R_UAS_Revisi.R).
 
 ## Anggota
 
-- Grace Natasha Ivana
-- I Gede Putu Oka Pramana Putra
-- Vione Cheneva Sinando
-- Timothy Rusman
+- Grace Natasha Ivana (6162301020)
+- I Gede Putu Oka Pramana Putra (6162301052) 
+- Vione Cheneva Sinando (6162401010)
+- Timothy Rusman (6162401014)
 
 ## Yang mengikuti skripsi dan yang ditambahkan
 
