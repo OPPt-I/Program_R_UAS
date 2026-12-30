@@ -110,7 +110,7 @@ dev.off()
 # AFT : log(T) = alpha + X beta + u + v + sigma*epsilon; Eksponensial: sigma = 1
 # u = efek spasial terstruktur (ICAR), v = efek spasial tidak terstruktur
 # Subbab 3.4: beta_k dan alpha berdistribusi N(0, 1000), dengan variansi 1000.
-# Gamma(alpha, mu) menggunakan shape = alpha dan rate = mu (Subbab 2.3.1).
+# Gamma(alpha, mu) menggunakan shape = alpha dan scale = mu (Subbab 2.3.1).
 # tau_u2 dan tau_v2 adalah presisi, bukan variansi atau simpangan baku.
 # Pers. (3.17)-(3.18) dibaca sebagai prior dengan variansi 1/tau_v2
 # dan 1/(tau_u2 * jumlah tetangga) untuk bentuk kondisional ICAR.
@@ -379,8 +379,8 @@ rantai_mcmc <- function(M, A, seed, iter = 10000, burn = 5000, thin = 1) {
     # Urutan indeks hyperprior mengikuti (3.19) persis:
     # tau_u2 ~ Gamma(alpha_v, mu_v), tau_v2 ~ Gamma(alpha_u, mu_u).
     # r adalah rank D-W, setelah kendala jumlah nol tiap komponen terhubung.
-    tau_u2 <- rgamma(1, shape = alpha_v + r / 2, rate = mu_v + sum(lam * a^2) / 2)
-    tau_v2 <- rgamma(1, shape = alpha_u + J / 2, rate = mu_u + sum(v^2) / 2)
+    tau_u2 <- rgamma(1, shape = alpha_v + r / 2, scale = 1 / (mu_v + sum(lam * a^2) / 2))
+    tau_v2 <- rgamma(1, shape = alpha_u + J / 2, scale = 1 / (mu_u + sum(v^2) / 2))
 
     if (i <= burn) {
       riwayat[i, ] <- theta
