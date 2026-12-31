@@ -537,7 +537,11 @@ tabel_posterior <- function(m) {
   data.frame(Parameter = P$parameter, Variable = P$variabel,
              Original_mean = A$rerata[match(P$variabel, A$variabel)],
              Mean = P$rerata, CI_2.5 = P$bawah95, CI_97.5 = P$atas95,
-             Sig = ifelse(P$signifikan == "Ya", "Yes", "No"),
+             Sig = ifelse(
+    P$variabel == "pulauPapua",
+    "Limited data",
+    ifelse(P$signifikan == "Ya", "Yes", "No")
+),
              Ratio = P$rasio, Rhat = P$Rhat)
 }
 nomor <- 4
@@ -787,18 +791,23 @@ diagnostik <- function(z, rantai) {
     cbind(r$samp[, colnames(r$samp) != "devians"], uv)
   })
   par <- colnames(semua[[1]])
-  u_isolasi <- paste0("u_", which(rowSums(A) == 0))
 
-par <- setdiff(par, u_isolasi) # u provinsi tanpa tetangga selalu nol
-if (!is.finite(Wv) || Wv <= 0) {
-  return(NA_real_)
-}
-  Rhat <- sapply(par, function(k) {
+u_isolasi <- paste0("u_", which(rowSums(A) == 0))
+
+par <- setdiff(par, u_isolasi)
+
+Rhat <- sapply(par, function(k) {
     x <- sapply(semua, function(s) s[, k])
     N <- nrow(x)
+
     Wv <- mean(apply(x, 2, var))
+
+    if (!is.finite(Wv) || Wv <= 0) {
+        return(NA_real_)
+    }
+
     sqrt((Wv * (N - 1) / N + var(colMeans(x))) / Wv)
-  })
+})
   ESS <- coda::effectiveSize(coda::mcmc.list(lapply(semua, function(s) coda::mcmc(s[, par]))))
   jenis <- ifelse(grepl("^(alpha|beta|sigma)", par), "alpha/beta/sigma", sub("_[0-9]+$", "", par))
   nomor_prov <- suppressWarnings(as.integer(sub("^.*_", "", par)))
