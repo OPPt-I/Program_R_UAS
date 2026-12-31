@@ -117,9 +117,9 @@ dev.off()
 sigma_k2 <- 1000
 sigma_alpha2 <- 1000
 alpha_sigma <- 1
-mu_sigma <- 0.001
+mu_sigma <- 1000
 alpha_u <- alpha_v <- 0.25
-mu_u <- mu_v <- 0.005
+mu_u <- mu_v <- 200
 
 PUNYA_SIGMA <- "Weibull" # hanya Weibull yang sigmanya diestimasi
 KATEGORIK <- c("tambang", "perkebunan", "pulau") # tidak distandardisasi
@@ -208,7 +208,7 @@ rantai_mcmc <- function(M, A, seed, iter = 10000, burn = 5000, thin = 1) {
   var_theta <- rep(sigma_k2, p)
   if (!cox) var_theta[1] <- sigma_alpha2
   # Log prior theta. Untuk log(sigma), faktor Jacobian memberikan
-  # tambahan log(sigma) pada log prior Gamma asal.
+  # tambahan log(sigma) pada log prior Gamma shape-scale asal.
   lp_theta <- function(theta) {
     s <- -sum(theta[1:p]^2) / (2 * sigma_k2)
     if (!cox && sigma_alpha2 != sigma_k2) {
@@ -216,7 +216,7 @@ rantai_mcmc <- function(M, A, seed, iter = 10000, burn = 5000, thin = 1) {
     }
     if (ada_sigma) {
       log_sigma <- theta[ntheta]
-      s <- s - mu_sigma * exp(log_sigma) + alpha_sigma * log_sigma
+      s <- s - (1 / mu_sigma) * exp(log_sigma) + alpha_sigma * log_sigma
     }
     s
   }
@@ -376,11 +376,11 @@ rantai_mcmc <- function(M, A, seed, iter = 10000, burn = 5000, thin = 1) {
     pred_x <- drop(X %*% theta[1:p])
 
     # Gibbs untuk presisi tau_u2 dan tau_v2.
-    # Urutan indeks hyperprior mengikuti (3.19) persis:
-    # tau_u2 ~ Gamma(alpha_v, mu_v), tau_v2 ~ Gamma(alpha_u, mu_u).
+    # # Urutan indeks hyperprior mengikuti (3.19) skripsi dan (49) laporan:
+    # tau_u2 ~ Gamma(alpha_v, mu_v), tau_v2 ~ Gamma(alpha_u, mu_u), shape-scale.
     # r adalah rank D-W, setelah kendala jumlah nol tiap komponen terhubung.
-    tau_u2 <- rgamma(1, shape = alpha_v + r / 2, scale = 1 / (mu_v + sum(lam * a^2) / 2))
-    tau_v2 <- rgamma(1, shape = alpha_u + J / 2, scale = 1 / (mu_u + sum(v^2) / 2))
+    tau_u2 <- rgamma(1, shape = alpha_v + r / 2, scale = 1 / (1 / mu_v + sum(lam * a^2) / 2))
+    tau_v2 <- rgamma(1, shape = alpha_u + J / 2, scale = 1 / (1 / mu_u + sum(v^2) / 2))
 
     if (i <= burn) {
       riwayat[i, ] <- theta
