@@ -434,7 +434,11 @@ ringkas <- function(z, R) {
   bukan_koef <- par_utama %in% c("alpha", "sigma")
   post <- data.frame(id = z$id, parameter = par_utama, variabel = variabel,
                      rerata = rerata, bawah95 = q[1, ], atas95 = q[2, ],
-                     signifikan = ifelse(q[1, ] > 0 | q[2, ] < 0, "Ya", "Tidak"),
+                     signifikan = ifelse(
+  par_utama == "sigma",
+  NA_character_,
+  ifelse(q[1, ] > 0 | q[2, ] < 0, "Ya", "Tidak")
+),
                      rasio = ifelse(bukan_koef, NA, exp(rerata)), # hazard ratio (CPH) atau time ratio (AFT)
                      rasio_bawah = ifelse(bukan_koef, NA, exp(q[1, ])),
                      rasio_atas = ifelse(bukan_koef, NA, exp(q[2, ])),
@@ -554,7 +558,12 @@ uji_ph <- function(z) {
   dd <- cbind(M$d, waktu_ = M$t, status_ = M$delta)
   do.call(rbind, lapply(c("efron", "breslow"), function(ties) {
     rumus <- reformulate(z$vars, "Surv(waktu_, status_)")
-    fit <- suppressWarnings(coxph(rumus, data = dd, ties = ties, model = TRUE))
+    fit <- coxph(
+  rumus,
+  data = dd,
+  ties = ties,
+  model = TRUE
+)
     h <- cox.zph(fit)$table
     data.frame(model = z$model, versi = z$versi, ties = ties, Variable = rownames(h),
                chisq = h[, "chisq"], df = h[, "df"], p_value = h[, "p"],
@@ -684,7 +693,11 @@ for (k in seq_along(daftar)) {
   }
 }
 # Papua tidak punya kejadian: risikonya paling rendah, tetapi angka persisnya tidak bisa dipastikan
-PRED$Note <- ifelse(d$pulau %in% tanpa_kejadian, "No events: lowest risk, exact value not determined by the data", "")
+PRED$Note <- ifelse(
+  d$pulau %in% tanpa_kejadian,
+  "No observed events during the study period; interpret model-based predictions with caution",
+  ""
+)
 write.csv(PRED, "hasil/Tabel_12_prediksi_kabkota.csv", row.names = FALSE)
 
 # rata-rata ln prediksi tiap provinsi
@@ -774,7 +787,12 @@ diagnostik <- function(z, rantai) {
     cbind(r$samp[, colnames(r$samp) != "devians"], uv)
   })
   par <- colnames(semua[[1]])
-  par <- par[apply(semua[[1]], 2, sd) > 1e-8] # u provinsi tanpa tetangga selalu nol
+  u_isolasi <- paste0("u_", which(rowSums(A) == 0))
+
+par <- setdiff(par, u_isolasi) # u provinsi tanpa tetangga selalu nol
+if (!is.finite(Wv) || Wv <= 0) {
+  return(NA_real_)
+}
   Rhat <- sapply(par, function(k) {
     x <- sapply(semua, function(s) s[, k])
     N <- nrow(x)
