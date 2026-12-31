@@ -664,7 +664,7 @@ uji_ph_spasial <- function(z) {
   dd <- cbind(M$d, waktu_ = M$t, status_ = M$delta, spasial_ = s$total[M$prov])
   do.call(rbind, lapply(c("efron", "breslow"), function(ties) {
     rumus <- reformulate(c(z$vars, "offset(spasial_)"), "Surv(waktu_, status_)")
-    fit <- suppressWarnings(coxph(rumus, data = dd, ties = ties, model = TRUE))
+    fit <- coxph(rumus, data = dd, ties = ties, model = TRUE)
     h <- cox.zph(fit)$table
     data.frame(model = z$model, versi = z$versi, ties = ties, Variable = rownames(h),
                chisq = h[, "chisq"], df = h[, "df"], p_value = h[, "p"],
@@ -696,7 +696,8 @@ for (k in seq_along(daftar)) {
     PRED[[paste0("medianT_", nm)]] <- exp(ln_prediksi) * log(2)^sigma
   }
 }
-# Papua tidak punya kejadian: risikonya paling rendah, tetapi angka persisnya tidak bisa dipastikan
+# Tidak terdapat kejadian deforestasi yang teramati di Papua selama periode pengamatan.
+# Prediksi berbasis model perlu diinterpretasikan dengan hati-hati.
 PRED$Note <- ifelse(
   d$pulau %in% tanpa_kejadian,
   "No observed events during the study period; interpret model-based predictions with caution",
@@ -714,15 +715,22 @@ write.csv(PRED_PROV, "hasil/Tabel_13_prediksi_provinsi.csv", row.names = FALSE)
 # median HR dan T tiap kelompok pulau, Papua di CPH 1 dan AFT tidak bisa dipastikan (lihat Note)
 kolom_asli <- grep("^(HR|T)_", names(PRED), value = TRUE)
 PRED_PULAU <- aggregate(PRED[kolom_asli], PRED["Island"], median)
-PRED_PULAU$Note <- ifelse(PRED_PULAU$Island %in% tanpa_kejadian,
-                          "No events: only the CPH 2 values can be interpreted", "")
+PRED_PULAU$Note <- ifelse(
+  PRED_PULAU$Island %in% tanpa_kejadian,
+  "No observed events during the study period; interpret model-based predictions with caution",
+  ""
+)
 write.csv(PRED_PULAU, "hasil/Tabel_14_median_pulau.csv", row.names = FALSE)
 
 # hazard ratio (CPH) dan time ratio (AFT) dengan interval 95%, untuk model dengan luas kebakaran
 RASIO <- POST[POST$versi == "terbakar" & !is.na(POST$rasio), ]
 RASIO <- data.frame(Model = RASIO$model, Variable = RASIO$variabel, Ratio = RASIO$rasio,
                     CI_2.5 = RASIO$rasio_bawah, CI_97.5 = RASIO$rasio_atas,
-                    Sig = ifelse(RASIO$signifikan == "Ya", "Yes", "No"),
+                    Sig = ifelse(
+  RASIO$variabel == "pulauPapua",
+  "Limited data",
+  ifelse(RASIO$signifikan == "Ya", "Yes", "No")
+),
                     Note = ifelse(RASIO$variabel %in% paste0("pulau", tanpa_kejadian),
                                   "No events in Papua, exact size not determined by the data", ""))
 write.csv(RASIO, "hasil/Tabel_15_HR_dan_TR.csv", row.names = FALSE)
@@ -734,7 +742,8 @@ print(data.frame(model = beta_kebakaran$model, rasio = exp(beta_kebakaran$rerata
 # peta tiap kabupaten/kota, warna lebih gelap = lebih rawan
 # batas wilayah: BPS 2020 dari geoBoundaries (CC BY 3.0 IGO), sudah disederhanakan
 batas <- read.csv("data/batas_kabkota.csv", check.names = FALSE)
-# Papua di luar skala (tidak ada kejadian), jadi diberi warna paling terang = paling aman
+# Pada model yang memuat variabel pulau, Papua dikecualikan dari penentuan rentang skala warna.
+# Warna paling terang tidak membuktikan bahwa Papua memiliki risiko deforestasi paling rendah.
 # nilai berisi satu peta atau dua peta berdampingan dengan skala warna yang sama
 gambar_peta <- function(nilai, file, judul, gelap_besar, ada_pulau) {
   papua <- ada_pulau & d$pulau %in% tanpa_kejadian
